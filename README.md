@@ -70,7 +70,7 @@ If ports such as 7777, 7778 or 27015 are already taken on your computer, Player 
 
 ![The player portal inside Player Tools](images/link-portal.png)
 
-When the owner runs a player portal, "Portal" at the top shows the announcements, server status, rules and guides, a summary of each server's settings and the shop (copy a purchase command and paste it into the in-game chat). For a P2P room the portal appears once you have joined and see "Connected directly"; for a public server, click "Open with Player Tools" on its arkfgf.com page or paste the address the owner gave you.
+When the owner runs a player portal, "Portal" at the top shows the announcements, server status, rules and guides, a summary of each server's settings and the shop (copy a purchase command and paste it into the in-game chat). For a P2P room the portal appears once you have joined and see "Connected directly"; for a public server you joined from the Server List in Player Tools ("Join game", "Add to favorites", or copying its address or command), Player Tools recognizes the server while the game is running and opens its portal, with the shop set to the server you are on. You can also click "Open with Player Tools" on its arkfgf.com page or paste the address the owner gave you.
 
 If you are signed in to Player Tools, you are signed in to the portal automatically and can see your points in the shop. The portal only receives an identity token that is valid for that portal, never your arkfgf.com sign-in.
 
