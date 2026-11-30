@@ -1,17 +1,127 @@
-# ARKFGF 玩家工具 / ARKFGF Player Tools
+<p align="center"><img src="images/icon.png" width="96" alt="ARKFGF"></p>
 
-这个仓库只用来发布 ARKFGF 玩家工具（ArkServerLink）的安装包，不包含源码。
+<h1 align="center">ARKFGF Player Tools</h1>
 
-- 下载：[arkfgf.com/download](https://arkfgf.com/download)（国内可以选择加速线路），或者本仓库的 [Releases](https://github.com/TBro1998/ArkServerLink/releases)
-- 已安装的玩家工具有新版本时会自动提示更新
-- 需要 Windows 10 / 11 64 位
-- 问题反馈：玩家 QQ 群 879898092，或者在本仓库提 Issue
+<p align="center">
+  English | <a href="README-zh.md">中文</a>
+</p>
 
----
+<p align="center">
+  A free Windows toolbox for ARK: Survival Evolved (ASE) and ARK: Survival Ascended (ASA) players.<br>
+  <a href="https://arkfgf.com/en/download"><b>Download</b></a> ·
+  <a href="https://arkfgf.com/en/link">About</a> ·
+  <a href="https://arkfgf.com/en/rooms">P2P lobby</a> ·
+  <a href="https://arkfgf.com/en/servers">Server list</a>
+</p>
 
-This repository only hosts the installers of ARKFGF Player Tools (ArkServerLink); the source code is not public.
+> This repository only hosts installers and release notes. The source code is not public.
 
-- Download from [arkfgf.com/download](https://arkfgf.com/download) or [Releases](https://github.com/TBro1998/ArkServerLink/releases)
-- Installed copies tell you when an update is available
+![A P2P room in Player Tools: rates, mod list, QQ group and the join button](images/link-room.png)
+
+## What it does
+
+- **P2P rooms**: join servers whose owners have no public IP. Player Tools punches a direct peer-to-peer connection between you and the server; game traffic never goes through a relay
+- **Server list**: the same list as [arkfgf.com/servers](https://arkfgf.com/en/servers), servers with a public IP you can join directly. Read other players' comments and post your own after signing in
+- **Player portal**: the owner's announcements, rules and guides, server settings and shop, plus your own points once signed in
+- **Game commands**: a command library, item and creature lookup, and admin commands typed straight into the game console
+- **Graphics**: presets or individual tweaks, each with its side effects explained, and always reversible
+- **Auto clicker**: toggle with a hotkey, click repeatedly or hold a key, paused automatically when you leave the game
+- **Painting import**: bring paintings made on [arkfgf.com/paint](https://arkfgf.com/en/paint) into the game
+
+## Download and install
+
+Download from [arkfgf.com/download](https://arkfgf.com/en/download) (mirrors are available if GitHub is slow for you) or from this repository's [Releases](https://github.com/TBro1998/ArkPlayerTools/releases).
+
+| File | Description |
+| --- | --- |
+| `ArkPlayerTools-<version>-windows-x64-setup.exe` (recommended) | Installer: the "Join / Open / Import with Player Tools" buttons on the website open the app directly, and it tells you when an update is available |
+| `ArkPlayerTools-<version>-windows-x64-portable.zip` | Portable: unzip and run, nothing written to the registry; the website can't open it and it doesn't update itself |
+| `SHA256SUMS.txt` | Checksums for verifying the downloads |
+
 - Requires 64-bit Windows 10 / 11
-- Feedback: open an issue in this repository
+- The installer isn't code-signed yet, so Windows Defender or SmartScreen may warn about it or block it. Check the file against `SHA256SUMS.txt`, or start with the portable version
+- The installed version checks for updates on start. When "New version" appears in the title bar, click it to update. If the download is slow, pick another mirror in the update dialog; by default it tests them and uses the fastest
+
+## Joining a server
+
+### P2P rooms
+
+1. Pick a room in the [P2P lobby](https://arkfgf.com/en/rooms), or click "Join with Player Tools" on a room page
+2. Sign in with Steam: with the Steam client running, a Steam window opens and you just click "Sign in"; otherwise sign in in your browser. Player Tools never sees your password
+3. Click "Join" and wait for "Connected directly", then click "Play". Player Tools adds the server to your Steam favorites and starts ARK
+4. In the game's main menu, open "Join ARK", switch to "Favorites" and join the server
+
+You can also add the address shown in Player Tools (usually `127.0.0.1:27015`) under Steam's "View → Game Servers → Favorites" yourself and join it from the in-game favorites list. Join from the list **in the game**: clicking "Connect" in Steam's favorites window fails with "Unable to query server info for invite", because ARK servers don't support that.
+
+**ASA servers**: servers marked "ASA" can't be joined from Steam favorites or the in-game list. Once Player Tools shows "Connected directly", click "Copy command" (for example `open 127.0.0.1:7777`), start ASA, press Tab in the main menu to open the console, paste and press Enter. A room can hold both ASE and ASA servers; joining once connects you to all of them.
+
+If ports such as 7777, 7778 or 27015 are already taken on your computer, Player Tools switches to other ports automatically (for ASA, use the port in the command it shows).
+
+### Server list
+
+"Servers" at the top lists servers with a public IP that you join without a P2P room. Switch between ASE and ASA, filter by mode, password and free slots, and search names, maps and mods.
+
+- ASE: click "Play" and Player Tools starts ARK through Steam and connects to the server (close ARK first), or click "Add to favorites" and join later from "Join ARK → Favorites"
+- ASA: copy the command shown (`open IP:port`), press Tab in the game's main menu to open the console, paste and press Enter
+- Comments are the same ones shown on the website. Anyone can read them; sign in with Steam to post, and only the author can delete a comment
+- "Open with Player Tools" on a server page at arkfgf.com opens that server in the app
+
+### Player portal
+
+![The player portal inside Player Tools](images/link-portal.png)
+
+When the owner runs a player portal, "Portal" at the top shows the announcements, server status, rules and guides, a summary of each server's settings and the shop (copy a purchase command and paste it into the in-game chat). For a P2P room the portal appears once you have joined and see "Connected directly"; for a public server, click "Open with Player Tools" on its arkfgf.com page or paste the address the owner gave you.
+
+If you are signed in to Player Tools, you are signed in to the portal automatically and can see your points in the shop. The portal only receives an identity token that is valid for that portal, never your arkfgf.com sign-in.
+
+## Game tools
+
+The tools under "Game tools" work without joining a room.
+
+### Game commands
+
+![Game commands: command library, items and creatures](images/link-gamecode.png)
+
+- **Command library**: common admin commands (fly, god mode, gear kits, taming, teleport, weather, kick and ban, and more) with descriptions and a form for their parameters. Commands that delete things or affect other players are marked "Dangerous" and ask for confirmation
+- **Items and creatures**: search items and creatures by English or Chinese name (with icons and categories), choose quantity, quality, blueprint and target player, or level and tamed/wild, and get `GiveItem`, `GMSummon` / `SpawnDino` and similar commands. ASE and ASA are listed separately; ASA-only content isn't shown for ASE
+- **Input settings**: store a server's admin password (encrypted with Windows DPAPI, readable only by your Windows user) and type `EnableCheats` with one click; save favorite commands and bind one to a hotkey (F5–F12) that types it in the game
+
+Copy a generated command, or click "Type into game": Player Tools switches to ARK, opens the console, types the command and presses Enter. The console key is read from the game's `Input.ini`, falling back to the game defaults Tab (ASE) / ~ (ASA), and can be set by hand. On multiplayer servers you need to log in as admin first; in single player the commands work right away.
+
+### Graphics
+
+![Graphics settings](images/link-graphics.png)
+
+- **ASE**: written to `Engine\Config\BaseDeviceProfiles.ini` in the game folder and applied the next time the game starts. The original file is backed up first (`BaseDeviceProfiles.ini.arkfgf-backup` in the same folder). "Remove Player Tools changes" removes only the section Player Tools wrote; "Restore original file" puts the backup back
+- **ASA**: generates console commands; press Tab in the game to open the console and paste them. Restarting the game restores the defaults
+- Each ASE option changes only one or two parameters, based on what the player community has tested. "Remove underwater blur" may stop the Tek helmet's scanning from working; "Map surface lighting" can make the screen half black and half white on some maps and needs `-sm4` in Steam's launch options
+- Gamma: type `gamma <value>` in the console in both ASE and ASA
+
+### Auto clicker
+
+Toggle with a hotkey (F8 by default, F5–F12 available) to click the left or right mouse button or a key repeatedly, or hold it down. By default it only clicks while the ARK window is in front, and pauses and releases held keys when you switch away.
+
+Graphics tweaks and the auto clicker only affect your own computer. Servers have their own rules, so check that the server allows them.
+
+### Painting import
+
+On [arkfgf.com/paint](https://arkfgf.com/en/paint), turn an image into an in-game painting (canvases, flags, signs and more, for both ASE and ASA) and click "Import with Player Tools". Confirm the preview and Player Tools puts it in the game's painting folder (`ShooterGame\Saved\MyPaintings` in the game folder) without overwriting paintings that have the same name. In the game, hold a paintbrush, left-click the target and choose "Load" at the top left of the painting screen. Carry the dyes it needs.
+
+## FAQ
+
+**I can't connect to a P2P room.** A direct connection needs both networks to allow hole punching. Most home connections work; some office, campus or strict mobile networks don't, and Player Tools tells you so instead of pretending to connect. Try another network, or ask the owner whether they have a server with a public IP.
+
+**Where is my data stored?** Settings are in `%AppData%\ArkPlayerTools` and the item and creature icons are cached in `%LocalAppData%\ArkPlayerTools\gameicons`. Delete these folders by hand after uninstalling if you want to remove everything.
+
+**What goes online?** P2P rooms, the server list, comments and Steam sign-in use arkfgf.com. Icons are downloaded from the [ARK Wiki](https://ark.wiki.gg) the first time they are shown and cached after that; if the Wiki can't be reached, icons show a question mark and everything else still works.
+
+**I used "ARKFGF Link" before.** From v0.1.0 the app has a new name and install folder, and the old version won't update to it. Uninstall the old version under Windows "Settings → Apps", install the new one and sign in with Steam again.
+
+## Feedback
+
+Open an [issue](https://github.com/TBro1998/ArkPlayerTools/issues) in this repository.
+
+## Credits
+
+- Item and creature data comes from the [ARK Wiki](https://ark.wiki.gg) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); Chinese names come from the game's official translation
+- ARK and the in-game icons and names are owned by Studio Wildcard. ARKFGF Player Tools is a third-party tool and is not affiliated with Studio Wildcard
