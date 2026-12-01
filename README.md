@@ -83,7 +83,7 @@ The tools under "Game tools" work without joining a room.
 ![Game commands: command library, items and creatures](images/link-gamecode.png)
 
 - **Command library**: common admin commands (fly, god mode, gear kits, taming, teleport, weather, kick and ban, and more) with descriptions and a form for their parameters. Commands that delete things or affect other players are marked "Dangerous" and ask for confirmation
-- **Items and creatures**: search items and creatures by English or Chinese name (with icons and categories), choose quantity, quality, blueprint and target player, or level and tamed/wild, and get `GiveItem`, `GMSummon` / `SpawnDino` and similar commands. ASE and ASA are listed separately; ASA-only content isn't shown for ASE
+- **Items and creatures**: search items and creatures by English or Chinese name (with icons and categories), choose quantity, quality, blueprint and target player, or level and tamed/wild, and get `GiveItem`, `GMSummon` / `SpawnDino` and similar commands. ASE and ASA are listed separately; ASA-only content isn't shown for ASE. Items and creatures from the mods you subscribed to, and new content the built-in list doesn't have yet, are added by scanning the game installed on your computer (tagged Mod, filter them with Mod; they have no icons). On ASA only mod content is added, with names made from the class names
 - **Input settings**: store a server's admin password (encrypted with Windows DPAPI, readable only by your Windows user) and type `EnableCheats` with one click; save favorite commands and bind one to a hotkey (F5–F12) that types it in the game
 
 Copy a generated command, or click "Type into game": Player Tools switches to ARK, opens the console, types the command and presses Enter. The console key is read from the game's `Input.ini`, falling back to the game defaults Tab (ASE) / ~ (ASA), and can be set by hand. On multiplayer servers you need to log in as admin first; in single player the commands work right away.
@@ -112,7 +112,7 @@ On [arkfgf.com/paint](https://arkfgf.com/en/paint), turn an image into an in-gam
 
 **I can't connect to a P2P room.** A direct connection needs both networks to allow hole punching. Most home connections work; some office, campus or strict mobile networks don't, and Player Tools tells you so instead of pretending to connect. Try another network, or ask the owner whether they have a server with a public IP.
 
-**Where is my data stored?** Settings are in `%AppData%\ArkPlayerTools` and the item and creature icons are cached in `%LocalAppData%\ArkPlayerTools\gameicons`. Delete these folders by hand after uninstalling if you want to remove everything.
+**Where is my data stored?** Settings are in `%AppData%\ArkPlayerTools` the item and creature icons are cached in `%LocalAppData%\ArkPlayerTools\gameicons` and the scan of your game files in `%LocalAppData%\ArkPlayerTools\gamescan`. Delete these folders by hand after uninstalling if you want to remove everything.
 
 **What goes online?** P2P rooms, the server list, comments and Steam sign-in use arkfgf.com. Icons are downloaded from the [ARK Wiki](https://ark.wiki.gg) the first time they are shown and cached after that; if the Wiki can't be reached, icons show a question mark and everything else still works.
 
@@ -124,5 +124,5 @@ Open an [issue](https://github.com/TBro1998/ArkPlayerTools/issues) in this repos
 
 ## Credits
 
-- Item and creature data comes from the [ARK Wiki](https://ark.wiki.gg) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); Chinese names come from the game's official translation
+- Item and creature data comes from the [ARK Wiki](https://ark.wiki.gg) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); Chinese names come from the game's official translation. Content added by scanning is read from your own game files and stays on your computer
 - ARK and the in-game icons and names are owned by Studio Wildcard. ARKFGF Player Tools is a third-party tool and is not affiliated with Studio Wildcard

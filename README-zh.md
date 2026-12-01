@@ -83,7 +83,7 @@
 ![游戏代码：中文指令库、物品和生物图鉴](images/link-gamecode.png)
 
 - **指令库**：常用管理员命令（飞行、无敌、给套装、驯服、传送、天气、踢人封禁等）的中文名、说明和参数表单，填好参数就生成命令。会删除东西或影响其他玩家的命令标了「危险」，输入前要确认
-- **物品与生物**：按中文名或英文名搜索物品和生物（带图标，按分类筛选），选数量、品质、是否图纸、给哪个玩家，或者等级、是否驯服，生成 `GiveItem`、`GMSummon` / `SpawnDino` 等命令。ASE 和 ASA 分开，只在 ASA 里有的内容不在 ASE 里显示
+- **物品与生物**：按中文名或英文名搜索物品和生物（带图标，按分类筛选），选数量、品质、是否图纸、给哪个玩家，或者等级、是否驯服，生成 `GiveItem`、`GMSummon` / `SpawnDino` 等命令。ASE 和 ASA 分开，只在 ASA 里有的内容不在 ASE 里显示。订阅的 Mod 里的物品和生物，以及内置数据里还没有的新内容，会扫描你电脑上装的游戏补上（标“Mod”，可以用“Mod”筛选，没有图标）；ASA 只补 Mod 的内容，名称由类名整理
 - **输入设置**：保存服务器的管理员密码（用 Windows DPAPI 加密，只有当前 Windows 用户能解开），进服后一键输入 `EnableCheats`；收藏命令，并且可以设一个热键（F5–F12），在游戏里按下就输入选定的命令
 
 生成的命令可以复制，也可以点「输入到游戏」：玩家工具切到 ARK，打开控制台，输入命令后回车。控制台键默认读游戏的 `Input.ini`，没改过时用游戏默认的 Tab（ASE）/ ~（ASA），也可以手动指定。多人服务器上这些命令要先管理员登录，单机可以直接用。
@@ -112,7 +112,7 @@
 
 **连不上联机房？** P2P 直连要两边的网络能打洞。大多数家用宽带没问题，部分公司网、校园网或严格的移动热点可能打不通，玩家工具会明确提示，不会假装连上了。可以换个网络试试，或者问服主有没有公网 IP 的服务器。
 
-**数据存在哪里？** 设置保存在 `%AppData%\ArkPlayerTools`，物品和生物的图标缓存在 `%LocalAppData%\ArkPlayerTools\gameicons`。卸载后想彻底清除，可以手动删除这两个目录。
+**数据存在哪里？** 设置保存在 `%AppData%\ArkPlayerTools`，物品和生物的图标缓存在 `%LocalAppData%\ArkPlayerTools\gameicons`，扫描游戏文件的结果在 `%LocalAppData%\ArkPlayerTools\gamescan`。卸载后想彻底清除，可以手动删除这几个目录。
 
 **需要联网的地方**：联机房、服务器列表、评论和 Steam 登录用 arkfgf.com；图标第一次显示时从 [ARK Wiki](https://ark.wiki.gg) 下载，之后不再联网，访问不了 Wiki 时图标显示问号，不影响使用。
 
@@ -125,5 +125,5 @@
 
 ## 版权说明
 
-- 物品和生物数据整理自 [ARK Wiki](https://ark.wiki.gg)（[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)），中文名取自游戏的官方翻译
+- 物品和生物数据整理自 [ARK Wiki](https://ark.wiki.gg)（[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)），中文名取自游戏的官方翻译；扫描补上的内容从你自己的游戏文件里读出，只保存在本机
 - ARK、方舟以及游戏里的图标、名称版权归 Studio Wildcard 所有。ARKFGF 玩家工具是第三方工具，和 Studio Wildcard 没有关联
