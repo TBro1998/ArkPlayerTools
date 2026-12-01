@@ -93,8 +93,9 @@ Copy a generated command, or click "Type into game": Player Tools switches to AR
 ![Graphics settings](images/link-graphics.png)
 
 - **ASE**: written to `Engine\Config\BaseDeviceProfiles.ini` in the game folder and applied the next time the game starts. The original file is backed up first (`BaseDeviceProfiles.ini.arkfgf-backup` in the same folder). "Remove Player Tools changes" removes only the section Player Tools wrote; "Restore original file" puts the backup back
-- **ASA**: generates console commands; press Tab in the game to open the console and paste them. Restarting the game restores the defaults
-- Each ASE option changes only one or two parameters, based on what the player community has tested. "Remove underwater blur" may stop the Tek helmet's scanning from working; "Map surface lighting" can make the screen half black and half white on some maps and needs `-sm4` in Steam's launch options
+- **ASA**: generates console commands; press Tab in the game to open the console and paste them. Restarting the game restores the defaults. The "Aberration" preset turns global illumination back on, so caves get their color back without restarting the game
+- **ASE old third-person camera**: a setting the game menu doesn't offer. The camera goes back to the old behavior and no longer zooms in and out when you turn or stand against a wall. It is written to `GameUserSettings.ini` and can only be changed while the game is closed (the game overwrites that file when it exits)
+- Each ASE option changes only one or two parameters, based on what the player community has tested. "Remove underwater blur" disables the vision effects of the Tek helmet, Snow Owl and similar; "Remove water surface" also hides the structure placement preview, projectile trails and supply drop beams; "Map surface lighting" can make the screen half black and half white on some maps and needs `-sm4` in Steam's launch options
 - Gamma: type `gamma <value>` in the console in both ASE and ASA
 
 ### Auto clicker
