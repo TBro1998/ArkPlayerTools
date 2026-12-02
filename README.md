@@ -59,7 +59,7 @@ If ports such as 7777, 7778 or 27015 are already taken on your computer, Player 
 
 ### Server list
 
-"Servers" at the top lists servers with a public IP that you join without a P2P room. Switch between ASE and ASA, filter by mode, password and free slots, and search names, maps and mods.
+"Servers" at the top lists servers with a public IP that you join without a P2P room. Switch between ASE and ASA. Filters and sorting match the website: filter by map, region, mode, XP rate, password, free slots, plugins, mods and more, sort by players, comments, rates or newest, and search names, maps and mods.
 
 - ASE: click "Play" and Player Tools starts ARK through Steam and connects to the server (close ARK first), or click "Add to favorites" and join later from "Join ARK → Favorites"
 - ASA: copy the command shown (`open IP:port`), press Tab in the game's main menu to open the console, paste and press Enter
