@@ -63,6 +63,7 @@ If ports such as 7777, 7778 or 27015 are already taken on your computer, Player 
 
 - ASE: click "Play" and Player Tools starts ARK through Steam and connects to the server (close ARK first), or click "Add to favorites" and join later from "Join ARK → Favorites"
 - ASA: copy the command shown (`open IP:port`), press Tab in the game's main menu to open the console, paste and press Enter
+- Player counts: a count marked "Real count" is the number of players actually online, reported by the owner's Commander. For other Survival Evolved servers, arkfgf.com counts the player list the server makes public, leaving out entries it considers fake; servers whose list can't be read show "?". The server details show the list, with suspected fake players in red
 - Comments are the same ones shown on the website. Anyone can read them; sign in with Steam to post, and only the author can delete a comment
 - "Open with Player Tools" on a server page at arkfgf.com opens that server in the app
 
