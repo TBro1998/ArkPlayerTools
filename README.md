@@ -21,7 +21,7 @@
 ## What it does
 
 - **P2P rooms**: join servers whose owners have no public IP. Player Tools punches a direct peer-to-peer connection between you and the server; game traffic never goes through a relay
-- **Server list**: the same list as [arkfgf.com/ase/servers](https://arkfgf.com/en/ase/servers), servers with a public IP you can join directly. Read other players' comments and post your own after signing in
+- **Server list**: the same list as [arkfgf.com/ase/servers](https://arkfgf.com/en/ase/servers), servers with a public IP you can join directly, starting with the ones you've joined or starred. Read other players' comments and post your own after signing in
 - **Player portal**: the owner's announcements, rules and guides, server settings and shop, plus your own points once signed in
 - **Game commands**: a command library, item and creature lookup, and admin commands typed straight into the game console
 - **Graphics**: pick individual tweaks and mix them yourself, each with its side effects explained, and always reversible
@@ -60,6 +60,8 @@ If ports such as 7777, 7778 or 27015 are already taken on your computer, Player 
 ### Server list
 
 "Servers" at the top lists servers with a public IP that you join without a P2P room. Switch between ASE and ASA. Filters and sorting match the website: filter by map, region, mode, XP rate, password, free slots, plugins, mods and more, sort by players, comments, rates or newest, and search names, maps and mods.
+
+The list has two tabs at the top, "My servers" and "All servers", and opens on "My servers": the servers you joined through Player Tools ("Play", "Add to favorites", or copying the address or command) plus the ones you starred with ☆. It keeps up to 50 servers; starred ones always stay and the rest are ordered by most recently joined. Each row shows the current player count, opens the owner's player portal if there is one, and lets you unstar the server or remove it from the list. When you can't find the server you want, switch to "All servers" for the filters, sorting and search described above.
 
 - ASE: click "Play" and Player Tools starts ARK through Steam and connects to the server (close ARK first), or click "Add to favorites" and join later from "Join ARK → Favorites"
 - ASA: copy the command shown (`open IP:port`), press Tab in the game's main menu to open the console, paste and press Enter
