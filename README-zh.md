@@ -11,7 +11,7 @@
   <a href="https://arkfgf.com/download"><b>下载</b></a> ·
   <a href="https://arkfgf.com/link">介绍</a> ·
   <a href="https://arkfgf.com/rooms">联机大厅</a> ·
-  <a href="https://arkfgf.com/servers">服务器列表</a>
+  <a href="https://arkfgf.com/ase/servers">服务器列表</a>
 </p>
 
 > 这个仓库只用来发布安装包和更新说明，不包含源码。
@@ -21,7 +21,7 @@
 ## 能做什么
 
 - **P2P 联机房**：服主没有公网 IP 也能进服。玩家工具用 P2P 打洞在你和服务器之间建立直连，游戏流量不经过任何中间服务器
-- **服务器列表**：和 [arkfgf.com/servers](https://arkfgf.com/servers) 是同一份数据，找到有公网 IP 的服务器直接进服；可以看其他玩家的评论，登录后发表自己的评论
+- **服务器列表**：和 [arkfgf.com/ase/servers](https://arkfgf.com/ase/servers) 是同一份数据，找到有公网 IP 的服务器直接进服；可以看其他玩家的评论，登录后发表自己的评论
 - **玩家站**：查看服主的公告、规则和指南、服务器设置和商店，登录后能看到自己的点数
 - **游戏代码**：中文指令库、物品和生物图鉴，生成管理员命令，一键输入到游戏控制台
 - **画质设置**：一键档位或者逐项勾选，每一项都写明了副作用，随时可以还原

@@ -11,7 +11,7 @@
   <a href="https://arkfgf.com/en/download"><b>Download</b></a> ·
   <a href="https://arkfgf.com/en/link">About</a> ·
   <a href="https://arkfgf.com/en/rooms">P2P lobby</a> ·
-  <a href="https://arkfgf.com/en/servers">Server list</a>
+  <a href="https://arkfgf.com/en/ase/servers">Server list</a>
 </p>
 
 > This repository only hosts installers and release notes. The source code is not public.
@@ -21,7 +21,7 @@
 ## What it does
 
 - **P2P rooms**: join servers whose owners have no public IP. Player Tools punches a direct peer-to-peer connection between you and the server; game traffic never goes through a relay
-- **Server list**: the same list as [arkfgf.com/servers](https://arkfgf.com/en/servers), servers with a public IP you can join directly. Read other players' comments and post your own after signing in
+- **Server list**: the same list as [arkfgf.com/ase/servers](https://arkfgf.com/en/ase/servers), servers with a public IP you can join directly. Read other players' comments and post your own after signing in
 - **Player portal**: the owner's announcements, rules and guides, server settings and shop, plus your own points once signed in
 - **Game commands**: a command library, item and creature lookup, and admin commands typed straight into the game console
 - **Graphics**: presets or individual tweaks, each with its side effects explained, and always reversible
