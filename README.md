@@ -26,6 +26,7 @@
 - **Game commands**: a command library, item and creature lookup, and admin commands typed straight into the game console
 - **Graphics**: pick individual tweaks and mix them yourself, each with its side effects explained, and always reversible
 - **Auto clicker**: toggle with a hotkey, click repeatedly or hold a key, paused automatically when you leave the game
+- **Chinese localization**: one click puts the community Simplified Chinese translation into the ASE game files, filling in what the official translation is missing, and it can be restored any time
 - **Painting import**: bring paintings made on [arkfgf.com/paint](https://arkfgf.com/en/paint) into the game
 
 ## Download and install
@@ -99,6 +100,7 @@ Copy a generated command, or click "Type into game": Player Tools switches to AR
 - **ASA**: generates console commands; press Tab in the game to open the console and paste them. Restarting the game restores the defaults. The "Restore global illumination" option turns global illumination back on, so Aberration caves get their color back without restarting the game
 - **ASE old third-person camera**: a setting the game menu doesn't offer. The camera goes back to the old behavior and no longer zooms in and out when you turn or stand against a wall. It is written to `GameUserSettings.ini` and can only be changed while the game is closed (the game overwrites that file when it exits)
 - Each ASE option changes only one or two parameters, based on what the player community has tested. "Remove underwater blur" disables the vision effects of the Tek helmet, Snow Owl and similar; "Remove water surface" also hides the structure placement preview, projectile trails and supply drop beams; "Map surface lighting" can make the screen half black and half white on some maps and needs `-sm4` in Steam's launch options
+- **Experimental options** (ASE only): a separate group at the bottom of the list for parameters that only have scattered community reports and have not been tested in the game, currently "Water translucency", "Remove screen vignette" and "Remove island fog". Their effects and side effects are uncertain, so use them with care and restore if something looks wrong
 - Gamma: type `gamma <value>` in the console in both ASE and ASA
 
 ### Auto clicker
@@ -106,6 +108,15 @@ Copy a generated command, or click "Type into game": Player Tools switches to AR
 Toggle with a hotkey (F8 by default, F5–F12 available) to click the left or right mouse button or a key repeatedly, or hold it down. By default it only clicks while the ARK window is in front, and pauses and releases held keys when you switch away.
 
 Graphics tweaks and the auto clicker only affect your own computer. Servers have their own rules, so check that the server allows them.
+
+### Chinese localization (ASE only)
+
+Puts the built-in community Simplified Chinese translation into ASE's game files, filling in entries the official translation is missing. Set the in-game language to Simplified Chinese.
+
+- **One-click localization**: before the first apply, Player Tools backs up the game's original Simplified Chinese file as `ShooterGame.locres.arkfgf-bak` in the same folder (`ShooterGame\Content\Localization\Game\zh-Hans-CN` in the game folder), then replaces it with a version that has the community translation layered on top. Only matching entries are replaced, so content added by later game updates keeps the game's own translation
+- **Restore**: puts the backup back. If a game update or Steam's file verification overwrites the translation, the page tells you; just apply it again. In that case Restore leaves the game's new file alone and only cleans up the leftover backup
+- Restart the game for the change to take effect if it is running. After applying or restoring, the Chinese names in Items and creatures are rescanned automatically
+- Localization only changes the game files on your own computer
 
 ### Painting import
 
