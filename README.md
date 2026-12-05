@@ -113,7 +113,7 @@ Graphics tweaks and the auto clicker only affect your own computer. Servers have
 
 Puts the built-in community Simplified Chinese translation into ASE's game files, filling in entries the official translation is missing. Set the in-game language to Simplified Chinese.
 
-- **One-click localization**: before the first apply, Player Tools backs up the game's original Simplified Chinese file as `ShooterGame.locres.arkfgf-bak` in the same folder (`ShooterGame\Content\Localization\Game\zh-Hans-CN` in the game folder), then replaces it with a version that has the community translation layered on top. Only matching entries are replaced, so content added by later game updates keeps the game's own translation
+- **One-click localization**: before the first apply, Player Tools backs up the game's original Simplified Chinese file as `ShooterGame.locres.arkfgf-bak` in the same folder (`ShooterGame\Content\Localization\Game\zh` in the game folder), then replaces it with a version that has the community translation layered on top. Only matching entries are replaced, so content added by later game updates keeps the game's own translation
 - **Restore**: puts the backup back. If a game update or Steam's file verification overwrites the translation, the page tells you; just apply it again. In that case Restore leaves the game's new file alone and only cleans up the leftover backup
 - Restart the game for the change to take effect if it is running. After applying or restoring, the Chinese names in Items and creatures are rescanned automatically
 - Localization only changes the game files on your own computer
