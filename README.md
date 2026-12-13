@@ -25,7 +25,7 @@
 - **Player portal**: the owner's announcements, rules and guides, server settings and shop, plus your own points once signed in
 - **Game commands**: a command library, item and creature lookup, and admin commands typed straight into the game console
 - **Graphics**: pick individual tweaks and mix them yourself, each with its side effects explained, and always reversible
-- **Auto clicker**: toggle with a hotkey, click repeatedly or hold a key, paused automatically when you leave the game
+- **Clicker · Crosshair**: a hotkey-toggled auto clicker that clicks repeatedly or holds a key and pauses when you leave the game, plus a crosshair at the center of the game window in the style and color you pick
 - **Chinese localization**: one click puts the community Simplified Chinese translation into the ASE game files, filling in what the official translation is missing, and it can be restored any time
 - **Painting import**: bring paintings made on [arkfgf.com/paint](https://arkfgf.com/en/paint) into the game
 
@@ -103,11 +103,12 @@ Copy a generated command, or click "Type into game": Player Tools switches to AR
 - **Experimental options** (ASE only): a separate group at the bottom of the list for parameters that only have scattered community reports and have not been tested in the game, currently "Water translucency", "Remove screen vignette" and "Remove island fog". Their effects and side effects are uncertain, so use them with care and restore if something looks wrong
 - Gamma: type `gamma <value>` in the console in both ASE and ASA
 
-### Auto clicker
+### Clicker · Crosshair
 
-Toggle with a hotkey (F8 by default, F5–F12 available) to click the left or right mouse button or a key repeatedly, or hold it down. By default it only clicks while the ARK window is in front, and pauses and releases held keys when you switch away.
+- **Auto clicker**: toggle with a hotkey (F8 by default, F5–F12 available) to click the left or right mouse button or a key repeatedly, or hold it down. By default it only clicks while the ARK window is in front, and pauses and releases held keys when you switch away
+- **Crosshair**: shows a crosshair at the exact center of the game window, in six styles (cross, gap cross, T, dot, circle, circle + dot) with adjustable color, size and thickness and an optional black outline. It only shows while the ARK window is in front and follows the game window in windowed mode. Run the game in borderless or windowed mode — it isn't visible in exclusive fullscreen
 
-Graphics tweaks and the auto clicker only affect your own computer. Servers have their own rules, so check that the server allows them.
+Graphics tweaks, the auto clicker and the crosshair only affect your own computer. Servers have their own rules, so check that the server allows them.
 
 ### Chinese localization (ASE only)
 
