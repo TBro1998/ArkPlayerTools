@@ -106,7 +106,7 @@ Copy a generated command, or click "Type into game": Player Tools switches to AR
 ### Clicker · Crosshair
 
 - **Auto clicker**: toggle with a hotkey (F8 by default, F5–F12 available) to click the left or right mouse button or a key repeatedly, or hold it down. By default it only clicks while the ARK window is in front, and pauses and releases held keys when you switch away
-- **Crosshair**: shows a crosshair at the exact center of the game window, in six styles (cross, gap cross, T, dot, circle, circle + dot) with adjustable color, size and thickness and an optional black outline. It only shows while the ARK window is in front and follows the game window in windowed mode. Run the game in borderless or windowed mode — it isn't visible in exclusive fullscreen
+- **Crosshair**: shows a crosshair at the exact center of the game window, in six styles (cross, gap cross, T, dot, circle, circle + dot) with adjustable color, size and thickness and an optional black outline. It shows even when the game isn't focused and sticks to the game window: windows that cover the game cover the crosshair too, and it follows the game window in windowed mode. Run the game in borderless or windowed mode — it isn't visible in exclusive fullscreen
 
 Graphics tweaks, the auto clicker and the crosshair only affect your own computer. Servers have their own rules, so check that the server allows them.
 
