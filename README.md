@@ -82,6 +82,8 @@ When the owner runs a player portal, "Portal" at the top shows the announcements
 
 If you are signed in to Player Tools, you are signed in to the portal automatically and can see your points in the shop. The portal only receives an identity token that is valid for that portal, never your arkfgf.com sign-in.
 
+Choose **Open in browser** to sign in automatically on supported HTTP and HTTPS portals. Player Tools and the browser must use the same network connection. If the browser is already signed in, it keeps the current account. HTTP sends login data in plain text.
+
 ## Game tools
 
 The tools under "Game tools" work without joining a room.
