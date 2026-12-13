@@ -85,6 +85,8 @@ If you are signed in to Player Tools, you are signed in to the portal automatica
 
 Choose **Open in browser** to sign in automatically on supported HTTP and HTTPS portals. Player Tools and the browser must use the same network connection. If the browser is already signed in, it keeps the current account. HTTP sends login data in plain text.
 
+On slower connections, the button shows a progress indicator. If automatic sign-in fails, check Player Tools or the portal for details. Reopen the portal from Player Tools to retry, or sign in with Steam on the portal.
+
 ## Game tools
 
 The tools under "Game tools" work without joining a room.
