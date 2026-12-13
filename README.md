@@ -26,6 +26,7 @@
 - **Sync mods before joining**: ASE server and room pages show how many of the server's mods you already have. One click has Steam subscribe to the missing ones and download them in the background, with the size left shown, so you don't sit waiting for downloads after joining
 - **Player portal**: the owner's announcements, rules and guides, server settings and shop, plus your own points once signed in
 - **Game commands**: a command library, item and creature lookup, and admin commands typed straight into the game console
+- **ASE version switching**: download the differences once, then switch between the public release and the `preaquatica` beta in one click
 - **Graphics**: pick individual tweaks and mix them yourself, each with its side effects explained, and always reversible
 - **Clicker · Crosshair**: a hotkey-toggled auto clicker that clicks repeatedly or holds a key and pauses when you leave the game, plus a crosshair at the center of the game window in the style and color you pick
 - **Chinese localization**: one click puts the community Simplified Chinese translation into the ASE game files, filling in what the official translation is missing, and it can be restored any time
@@ -97,6 +98,12 @@ The tools under "Game tools" work without joining a room.
 - **Input settings**: store a server's admin password (encrypted with Windows DPAPI, readable only by your Windows user) and type `EnableCheats` with one click; save favorite commands and bind one to a hotkey (F5–F12) that types it in the game
 
 Copy a generated command, or click "Type into game": Player Tools switches to ARK, opens the console, types the command and presses Enter. The console key is read from the game's `Input.ini`, falling back to the game defaults Tab (ASE) / ~ (ASA), and can be set by hand. On multiplayer servers you need to log in as admin first; in single player the commands work right away.
+
+### ASE version switching
+
+Quit ARK, open **Tools → ASE version** and select the other version. Player Tools restarts Steam if it's running. The first switch caches your current version and asks Steam to download the differences. The game drive needs to support hard links (for example, NTFS) and have room for the update. If the download doesn't start, open **Beta settings** to check the selected branch.
+
+Once both versions are ready, you can switch locally in one click. They share saves and Workshop mods. Steam may still download new game patches.
 
 ### Graphics
 
