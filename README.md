@@ -22,6 +22,7 @@
 
 - **P2P rooms**: join servers whose owners have no public IP. Player Tools punches a direct peer-to-peer connection between you and the server; game traffic never goes through a relay
 - **Server list**: the same list as [arkfgf.com/ase/servers](https://arkfgf.com/en/ase/servers), servers with a public IP you can join directly, starting with the ones you've joined or starred. Read other players' comments and post your own after signing in
+- **Sync mods before joining**: ASE server and room pages show how many of the server's mods you already have. One click has Steam subscribe to the missing ones and download them in the background, with the size left shown, so you don't sit waiting for downloads after joining
 - **Player portal**: the owner's announcements, rules and guides, server settings and shop, plus your own points once signed in
 - **Game commands**: a command library, item and creature lookup, and admin commands typed straight into the game console
 - **Graphics**: pick individual tweaks and mix them yourself, each with its side effects explained, and always reversible
@@ -66,6 +67,7 @@ The list has two tabs at the top, "My servers" and "All servers", and opens on "
 
 - ASE: click "Play" and Player Tools starts ARK through Steam and connects to the server (close ARK first), or click "Add to favorites" and join later from "Join ARK → Favorites"
 - ASA: copy the command shown (`open IP:port`), press Tab in the game's main menu to open the console, paste and press Enter
+- Mods (ASE only): the server page shows how many of its mods are already on your PC and how much is left to download. Click "Sync mods" and Steam subscribes to the missing mods and downloads them in the background (Steam must be open and signed in). Each mod is marked "Ready", "Downloading" and so on, and Steam's Downloads page shows the progress too. Room pages work the same way. The first time the game starts after the download, it still takes a moment to install the mods
 - Player counts: for Survival Evolved servers, arkfgf.com counts the player list the server makes public, leaving out entries it considers fake; servers whose list can't be read show "?". The server details show the list, with suspected fake players in red
 - Comments are the same ones shown on the website. Anyone can read them; sign in with Steam to post, and only the author can delete a comment
 - "Open with Player Tools" on a server page at arkfgf.com opens that server in the app
