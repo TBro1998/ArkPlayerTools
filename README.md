@@ -22,6 +22,7 @@
 
 - **P2P rooms**: join servers whose owners have no public IP. Player Tools punches a direct peer-to-peer connection between you and the server; game traffic never goes through a relay
 - **Server list**: the same list as [arkfgf.com/ase/servers](https://arkfgf.com/en/ase/servers), servers with a public IP you can join directly, starting with the ones you've joined or starred. Read other players' comments and post your own after signing in
+- **Wipe alerts**: subscribe to a server and get a desktop notification a day and an hour before it wipes, and when it starts a new world
 - **Sync mods before joining**: ASE server and room pages show how many of the server's mods you already have. One click has Steam subscribe to the missing ones and download them in the background, with the size left shown, so you don't sit waiting for downloads after joining
 - **Player portal**: the owner's announcements, rules and guides, server settings and shop, plus your own points once signed in
 - **Game commands**: a command library, item and creature lookup, and admin commands typed straight into the game console
@@ -71,6 +72,7 @@ The list has two tabs at the top, "My servers" and "All servers", and opens on "
 - Player counts: for Survival Evolved servers, arkfgf.com counts the player list the server makes public, leaving out entries it considers fake; servers whose list can't be read show "?". The server details show the list, with suspected fake players in red
 - Comments are the same ones shown on the website. Anyone can read them; sign in with Steam to post, and only the author can delete a comment
 - "Open with Player Tools" on a server page at arkfgf.com opens that server in the app
+- Wipe alerts: servers whose owners set a wipe schedule in ARK Server Commander show the next wipe time, and servers that recently started a new world are marked "Fresh". Click the bell next to a server's name to subscribe: Player Tools shows a desktop notification a day and an hour before the wipe and when the server starts a new world, and clicking it opens the server. Your subscriptions are under "Wipe alerts" at the top of the list. You can also click "Subscribe in Player Tools" in the wipe calendar or on a server page at arkfgf.com. Subscriptions stay on your PC and need no sign-in; alerts only appear while Player Tools is open
 
 ### Player portal
 
