@@ -105,7 +105,11 @@ Copy a generated command, or click "Type into game": Player Tools switches to AR
 
 Quit ARK, open **Tools → ASE version** and select the other version. Player Tools restarts Steam if it's running. The first switch caches your current version and asks Steam to download the differences. Allow space for the cache and Steam's temporary update files, which can approach the size of a full installation. If the download doesn't start, open **Beta settings** to check the selected branch.
 
-**Save space** stores the standby version in compressed parts on the game drive or a drive you choose. Select **Compress standby version** to convert an existing copy. Compression and extraction take time on each switch. **Fast switching** keeps both installations unpacked and requires hard links for the initial snapshot. After an interruption, connect the cache drive and select **Restore installation** to resume.
+**Save space** stores the standby version in compressed parts on the game drive or a drive you choose. Select **Compress standby version** to convert an existing copy.
+
+**Compression profile** offers four S2 and four Zstd settings. Use the default **S2 balanced** for faster switching or choose Zstd to save more disk space. **Parallel parts** lets you process 1, 2, 4 or 8 parts at once. The default is 4. Higher counts use more memory and disk bandwidth. The tool remembers your choices and uses the selected profile for the next archive. Existing archives open directly.
+
+**Fast switching** keeps both installations unpacked and requires hard links for the initial snapshot. After an interruption, connect the cache drive and select **Restore installation** to resume with the original settings.
 
 Once both versions are ready, you can switch locally in one click. They share saves and Workshop mods. Steam may still download new game patches.
 
