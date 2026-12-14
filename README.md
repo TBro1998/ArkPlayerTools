@@ -26,7 +26,7 @@
 - **Sync mods before joining**: ASE server and room pages show how many of the server's mods you already have. One click has Steam subscribe to the missing ones and download them in the background, with the size left shown, so you don't sit waiting for downloads after joining
 - **Player portal**: the owner's announcements, rules and guides, server settings and shop, plus your own points once signed in
 - **Game commands**: a command library, item and creature lookup, and admin commands typed straight into the game console
-- **ASE version switching**: download the differences once, then switch between the public release and the `preaquatica` beta in one click
+- **ASE version switching**: download the differences once, then switch between Snail Aquatica (361) and Wildcard Original (358) in one click
 - **Graphics**: pick individual tweaks and mix them yourself, each with its side effects explained, and always reversible
 - **Clicker · Crosshair**: a hotkey-toggled auto clicker that clicks repeatedly or holds a key and pauses when you leave the game, plus a crosshair at the center of the game window in the style and color you pick
 - **Chinese localization**: one click puts the community Simplified Chinese translation into the ASE game files, filling in what the official translation is missing, and it can be restored any time
@@ -57,7 +57,7 @@ Download from [arkfgf.com/download](https://arkfgf.com/en/download) (mirrors are
 
 You can also add the address shown in Player Tools (usually `127.0.0.1:27015`) under Steam's "View → Game Servers → Favorites" yourself and join it from the in-game favorites list. Join from the list **in the game**: clicking "Connect" in Steam's favorites window fails with "Unable to query server info for invite", because ARK servers don't support that.
 
-**ASA servers**: servers marked "ASA" can't be joined from Steam favorites or the in-game list. Once Player Tools shows "Connected directly", click "Copy command" (for example `open 127.0.0.1:7777`), start ASA, press Tab in the main menu to open the console, paste and press Enter. A room can hold both ASE and ASA servers; joining once connects you to all of them.
+**ASA servers**: servers marked "Survival Ascended (ASA)" can't be joined from Steam favorites or the in-game list. Once Player Tools shows "Connected directly", click "Copy command" (for example `open 127.0.0.1:7777`), start ASA, press Tab in the main menu to open the console, paste and press Enter. A room can hold both ASE and ASA servers; joining once connects you to all of them.
 
 If ports such as 7777, 7778 or 27015 are already taken on your computer, Player Tools switches to other ports automatically (for ASA, use the port in the command it shows).
 
