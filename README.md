@@ -107,7 +107,7 @@ Quit ARK, open **Tools → ASE version** and select the other version. Player To
 
 **Save space** stores the standby version in compressed parts on the game drive or a drive you choose. Select **Compress standby version** to convert an existing copy.
 
-**Compression profile** offers four S2 and four Zstd settings. Use the default **S2 balanced** for faster switching or choose Zstd to save more disk space. **Parallel parts** lets you process 1, 2, 4 or 8 parts at once. The default is 4. Higher counts use more memory and disk bandwidth. The tool remembers your choices and uses the selected profile for the next archive. Existing archives open directly.
+The standby copy uses fast S2 compression. Each part holds about 4 GiB of source data. Larger files get their own part. **Parallel parts** defaults to **Auto**, which uses your CPU and drive type to choose how many parts to process at once. You can also select 1, 2, 4 or 8. Higher counts use more memory and temporary disk space. The tool remembers your choice.
 
 **Fast switching** keeps both installations unpacked and requires hard links for the initial snapshot. After an interruption, connect the cache drive and select **Restore installation** to resume with the original settings.
 
