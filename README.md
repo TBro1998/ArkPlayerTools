@@ -83,6 +83,8 @@ When the owner runs a player portal, "Portal" at the top shows the announcements
 
 If you are signed in to Player Tools, you are signed in to the portal automatically and can see your points in the shop. The portal only receives an identity token that is valid for that portal, never your arkfgf.com sign-in.
 
+Blue tiles highlight items you can buy or claim. Grey tiles show a points shortfall, a level requirement or a kit restriction. Levels come from the selected map’s save. The game checks permission groups.
+
 Choose **Open in browser** to sign in automatically on supported HTTP and HTTPS portals. Player Tools and the browser must use the same network connection. If the browser is already signed in, it keeps the current account. HTTP sends login data in plain text.
 
 On slower connections, the button shows a progress indicator. If automatic sign-in fails, check Player Tools or the portal for details. Reopen the portal from Player Tools to retry, or sign in with Steam on the portal.
