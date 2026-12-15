@@ -95,7 +95,7 @@ The tools under "Game tools" work without joining a room.
 
 ![Game commands: command library, items and creatures](images/link-gamecode.png)
 
-- **Command library**: common admin commands (fly, god mode, gear kits, taming, teleport, weather, kick and ban, and more) with descriptions and a form for their parameters. Commands that delete things or affect other players are marked "Dangerous" and ask for confirmation
+- **Command library**: browse by category or search for commands such as fly, god mode, gear kits, taming, teleport, weather, kick and ban. Click a tile in the grid to see the description and fill in parameters in a floating panel. Click the same tile again or press Esc to close it. Commands that delete things or affect other players are marked "Dangerous" and ask for confirmation
 - **Items and creatures**: search items and creatures by English or Chinese name (with icons and categories), choose quantity, quality, blueprint and target player, or level and tamed/wild, and get `GiveItem`, `GMSummon` / `SpawnDino` and similar commands. ASE and ASA are listed separately; ASA-only content isn't shown for ASE. Items and creatures from the mods you subscribed to, and new content the built-in list doesn't have yet, are added by scanning the game installed on your computer (tagged Mod; they all live under the Mod category, where you can pick which mod to show; they have no icons). On ASA only mod content is added, with names made from the class names
 - **Input settings**: store a server's admin password (encrypted with Windows DPAPI, readable only by your Windows user) and type `EnableCheats` with one click; save favorite commands and bind one to a hotkey (F5–F12) that types it in the game
 
