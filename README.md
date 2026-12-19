@@ -81,6 +81,8 @@ The list has two tabs at the top, "My servers" and "All servers", and opens on "
 
 When the owner runs a player portal, "Portal" at the top shows the announcements, server status, rules and guides, a summary of each server's settings and the shop (copy a purchase command and paste it into the in-game chat). For a P2P room the portal appears once you have joined and see "Connected directly"; for a public server you joined from the Server List in Player Tools ("Join game", "Add to favorites", or copying its address or command), Player Tools recognizes the server while the game is running and opens its portal, with the shop set to the server you are on. You can also click "Open with Player Tools" on its arkfgf.com page or paste the address the owner gave you.
 
+The recent list on the left remembers portal names. If the host leaves the name blank, it shows the first server's name, falling back to the address. Hover over an entry to see its address.
+
 Use HTTPS to protect sign-in and chat. Copy the full link from the host, including the certificate fingerprint (#tls-sha256=). After a certificate change, get a new link or rejoin the room.
 
 If you are signed in to Player Tools, you are signed in to the portal automatically and can see your points in the shop. The portal only receives an identity token that is valid for that portal, never your arkfgf.com sign-in.
