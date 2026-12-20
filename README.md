@@ -65,7 +65,7 @@ If ports such as 7777, 7778 or 27015 are already taken on your computer, Player 
 
 "Servers" at the top lists servers with a public IP that you join without a P2P room. Switch between ASE and ASA. Filters and sorting match the website: filter by map, region, mode, XP rate, password, free slots, plugins, mods and more, sort by players, comments, rates or newest, and search names, maps and mods.
 
-The list has two tabs at the top, "My servers" and "All servers", and opens on "My servers": the servers you joined through Player Tools ("Play", "Add to favorites", or copying the address or command) plus the ones you starred with ☆. It keeps up to 50 servers; starred ones always stay and the rest are ordered by most recently joined. Each row shows the current player count, opens the owner's player portal if there is one, and lets you unstar the server or remove it from the list. When you can't find the server you want, switch to "All servers" for the filters, sorting and search described above.
+The list has three tabs, “My servers”, “Wipe alerts” and “All servers”. On builds with an ASE / ASA switch in the top bar, each tab shows the selected game and each game remembers its own filters. “My servers” opens first and lists servers you joined through Player Tools (by launching the game, adding a Steam favourite or copying an address or command) plus the ones you starred with ☆. It keeps up to 50 servers across both games. Starred ones stay and the rest are ordered by most recently joined. Each row shows the current player count, opens the owner's player portal if available, and lets you unstar the server or remove it. Switch to “All servers” to search, filter and sort.
 
 - ASE: click "Play" and Player Tools starts ARK through Steam and connects to the server (close ARK first), or click "Add to favorites" and join later from "Join ARK → Favorites"
 - ASA: copy the command shown (`open IP:port`), press Tab in the game's main menu to open the console, paste and press Enter
@@ -97,6 +97,12 @@ On slower connections, the button shows a progress indicator. If automatic sign-
 
 The tools under "Game tools" work without joining a room.
 
+If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembers this choice for Graphics, Commands, Items & creatures, the console key in Input settings and the server list. Mixed rooms and player sites show servers for your game first. Click the connection at the bottom to return to your room or server.
+
+- **Display & controls** contains Graphics, Auto-clicker and Crosshair. ASE also has Game filters. Expand “Game folder & setup” for ReShade settings.
+- **Game management** appears for ASE and includes Game version, Mod manager and Translation. Search mods by name or ID. Bulk unsubscribe applies to checked items in the current results.
+- **Single player / admin** contains Commands, Items & creatures and Input settings. Open Input settings to manage admin logins, favourites, hotkeys and how commands are sent.
+
 ### Game commands
 
 ![Game commands: command library, items and creatures](images/link-gamecode.png)
@@ -109,7 +115,7 @@ Copy a generated command, or click "Type into game": Player Tools switches to AR
 
 ### ASE version switching
 
-Quit ARK, open **Tools → ASE version** and select the other version. Player Tools restarts Steam if it's running. The first switch caches your current version and asks Steam to download the differences. Allow space for the cache and Steam's temporary update files, which can approach the size of a full installation. If the download doesn't start, open **Beta settings** to check the selected branch.
+Quit ARK, select ASE, open **Game tools → Game version** and select the other version. Player Tools restarts Steam if it's running. The first switch caches your current version and asks Steam to download the differences. Allow space for the cache and Steam's temporary update files, which can approach the size of a full installation. If the download doesn't start, open **Beta settings** to check the selected branch.
 
 **Save space** stores the standby version in compressed parts on the game drive or a drive you choose. Select **Compress standby version** to convert an existing copy.
 
@@ -135,6 +141,8 @@ In ReShade global settings, search existing ReShade.ini keys and edit values in 
 ### Graphics
 
 ![Graphics settings](images/link-graphics.png)
+
+On builds with category tabs, open **Selected** to review your choices. For ASE, use **Apply** or **Update settings** at the bottom. Open **Backup & restore** to undo changes. For ASA, copy the command at the bottom.
 
 - **ASE**: written to `Engine\Config\BaseDeviceProfiles.ini` in the game folder and applied the next time the game starts. The original file is backed up first (`BaseDeviceProfiles.ini.arkfgf-backup` in the same folder). "Remove Player Tools changes" removes only the section Player Tools wrote; "Restore original file" puts the backup back
 - **ASA**: generates console commands; press Tab in the game to open the console and paste them. Restarting the game restores the defaults. The "Restore global illumination" option turns global illumination back on, so Aberration caves get their color back without restarting the game
