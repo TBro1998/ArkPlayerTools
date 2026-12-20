@@ -129,7 +129,7 @@
 
 打开「游戏工具 → 游戏滤镜」，直接启用或调节锐化、饱和度、对比度、色温、曝光、伽马、高光、阴影和自然饱和度。拖动分界线对比 ArkColor 的效果，切换草原、密林和洞穴截图或用自己的截图预览，截图留在本机。
 
-**仅供单机使用。** ReShade 将 ASE 列为禁用，联机前请移除 ReShade 本体。[官方兼容表](https://github.com/crosire/reshade-shaders/blob/list/Compatibility.ini)
+**滤镜可用于单机和未开启 BattlEye（BE）的服务器。** 用 Steam 启动 ASE 时，请选择 **No BattlEye**。实测安装 ReShade 后无法加入开启 BE 的服务器。要加入这类服务器，请退出游戏，移除 ReShade 本体，再启用 BattlEye 启动游戏。关闭效果或还原预设后，本体仍会加载。[官方兼容表](https://github.com/crosire/reshade-shaders/blob/list/Compatibility.ini)
 
 1. 退出 ASE，展开「游戏目录与安装」，确认 Steam 或 Epic 游戏目录。点「一键安装 ReShade 和全部着色器」。ReShade 标准版从官网下载，效果包与工具更新共用「下载线路」，可选自动测速、GitHub 直连或加速站。已有 ReShade 时点「安装全部着色器」，保留已有的同名文件。安装期间保持游戏关闭。停止或部分失败后，可换线路再点「继续安装」，本次工具运行期间会跳过已成功的包。
 2. 点「启用滤镜」，下次启动生效。首次应用会备份 ReShade.ini。「还原并移除滤镜」恢复先前的预设。要移除本体，在「游戏目录与安装」点「移除 ReShade 本体」，配置和着色器会保留。该按钮仅在检测到与工具提供的标准版完全匹配的 dxgi.dll 时显示。
