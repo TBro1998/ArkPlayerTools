@@ -119,6 +119,17 @@ The standby copy uses fast S2 compression. Each part holds about 4 GiB of source
 
 Once both versions are ready, you can switch locally in one click. They share saves and Workshop mods. Steam may still download new game patches.
 
+### ASE game filters
+
+Open **Game tools → Game filters** to enable the defaults or adjust sharpness, saturation, contrast, warmth, exposure, gamma, highlights, shadows and vibrance. Drag the divider to preview ArkColor on three scenes or your own screenshot. Screenshots stay on your PC.
+
+1. Locate your Steam or Epic ASE installation. In the [standard ReShade installer](https://reshade.me/#download), select `ShooterGame\Binaries\Win64\ShooterGame.exe` and DirectX 10/11/12. Launch ASE once, exit and select Refresh.
+2. Click Enable filter and restart ASE. Check your server rules before playing online. The first application backs up ReShade.ini. Choose Restore & remove to return to the previous preset. To remove ReShade itself, use its installer and select Uninstall.
+3. Open Local ReShade effects and order to search installed effects, toggle them, reorder them and adjust parameters. Import or export the complete local preset as an .ini. Press Home in game to see compiled options and the live result. Exit ASE, refresh and load the active settings before further edits.
+4. [Community presets](https://arkfgf.com/en/filters) show the most downloaded presets first, with a Latest tab for new uploads. Open a preview in the installed app or import the downloaded .ini in the portable version. The community shares nine ArkColor settings. Sign in with Steam to publish, rate, bookmark and delete your own presets.
+
+In ReShade global settings, search existing ReShade.ini keys and edit values in their original format. Select Save global settings or Restore previous settings to undo the last save. The filter controls manage preset paths.
+
 ### Graphics
 
 ![Graphics settings](images/link-graphics.png)
