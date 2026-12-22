@@ -77,15 +77,17 @@ The list has three tabs, “My servers”, “Wipe alerts” and “All servers�
 
 ### Player portal
 
-![The player portal inside Player Tools](images/link-portal.png)
+Player Tools displays the portal website hosted by the server owner. Use the refresh button beside the portal name to load updates. The owner chooses which shops, activities and markets to enable.
 
 When the owner runs a player portal, "Portal" at the top shows the announcements, server status, rules and guides, a summary of each server's settings and the shop (copy a purchase command and paste it into the in-game chat). For a P2P room the portal appears once you have joined and see "Connected directly"; for a public server you joined from the Server List in Player Tools ("Join game", "Add to favorites", or copying its address or command), Player Tools recognizes the server while the game is running and opens its portal, with the shop set to the server you are on. You can also click "Open with Player Tools" on its arkfgf.com page or paste the address the owner gave you.
 
-The recent list on the left remembers portal names. If the host leaves the name blank, it shows the first server's name, falling back to the address. Hover over an entry to see its address.
+Click the portal name at the top left to switch portals or paste an address. If the host leaves the name blank, it shows the first server's name, falling back to the address. Hover over an entry to see its address.
 
 Use HTTPS to protect sign-in and chat. Copy the full link from the host, including the certificate fingerprint (#tls-sha256=). After a certificate change, get a new link or rejoin the room.
 
-If you are signed in to Player Tools, you are signed in to the portal automatically and can see your points in the shop. The portal only receives an identity token that is valid for that portal, never your arkfgf.com sign-in.
+Shops and rewards use locally scanned item, creature and mod icons when available, with ARK Wiki as a fallback. Icons refresh when scanning finishes. Turn on the in-game overlay to choose a chat channel and a screen corner.
+
+Switch Steam accounts in the Player Tools header to switch portal accounts. If you are signed in to Player Tools, you are signed in to supported portals automatically and can see your points in the shop. The portal only receives an identity token that is valid for that portal, never your arkfgf.com sign-in.
 
 Blue tiles highlight items you can buy or claim. Grey tiles show a points shortfall, a level requirement or a kit restriction. Levels come from the selected map’s save. The game checks permission groups.
 
@@ -108,7 +110,7 @@ If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembe
 ![Game commands: command library, items and creatures](images/link-gamecode.png)
 
 - **Command library**: browse by category or search for commands such as fly, god mode, gear kits, taming, teleport, weather, kick and ban. Click a tile in the grid to see the description and fill in parameters in a floating panel. Click the same tile again or press Esc to close it. Commands that delete things or affect other players are marked "Dangerous" and ask for confirmation
-- **Items and creatures**: search items and creatures by English or Chinese name (with icons and categories), choose quantity, quality, blueprint and target player, or level and tamed/wild, and get `GiveItem`, `GMSummon` / `SpawnDino` and similar commands. ASE and ASA are listed separately; ASA-only content isn't shown for ASE. Items and creatures from the mods you subscribed to, and new content the built-in list doesn't have yet, are added by scanning the game installed on your computer (tagged Mod; they all live under the Mod category, where you can pick which mod to show; they have no icons). On ASA only mod content is added, with names made from the class names
+- **Items and creatures**: search items and creatures by English or Chinese name (with icons and categories), choose quantity, quality, blueprint and target player, or level and tamed/wild, and get `GiveItem`, `GMSummon` / `SpawnDino` and similar commands. ASE and ASA are listed separately; ASA-only content isn't shown for ASE. Items and creatures from the mods you subscribed to, and new content the built-in list doesn't have yet, are added by scanning the game installed on your computer (tagged Mod; they all live under the Mod category, where you can pick which mod to show; icon availability depends on the local scan). On ASA only mod content is added, with names made from the class names
 - **Input settings**: store a server's admin password (encrypted with Windows DPAPI, readable only by your Windows user) and type `EnableCheats` with one click; save favorite commands and bind one to a hotkey (F5–F12) that types it in the game
 
 Copy a generated command, or click "Type into game": Player Tools switches to ARK, opens the console, types the command and presses Enter. The console key is read from the game's `Input.ini`, falling back to the game defaults Tab (ASE) / ~ (ASA), and can be set by hand. On multiplayer servers you need to log in as admin first; in single player the commands work right away.
@@ -180,7 +182,7 @@ On [arkfgf.com/paint](https://arkfgf.com/en/paint), turn an image into an in-gam
 
 **Where is my data stored?** Settings are in `%AppData%\ArkPlayerTools` the item and creature icons are cached in `%LocalAppData%\ArkPlayerTools\gameicons` and the scan of your game files in `%LocalAppData%\ArkPlayerTools\gamescan`. Delete these folders by hand after uninstalling if you want to remove everything.
 
-**What goes online?** P2P rooms, the server list, comments and Steam sign-in use arkfgf.com. Icons are downloaded from the [ARK Wiki](https://ark.wiki.gg) the first time they are shown and cached after that; if the Wiki can't be reached, icons show a question mark and everything else still works.
+**What goes online?** P2P rooms, the server list, comments and Steam sign-in use arkfgf.com. Missing icons are downloaded from the [ARK Wiki](https://ark.wiki.gg) the first time they are shown and cached after that; if the Wiki can't be reached, icons show a question mark and everything else still works.
 
 **I used "ARKFGF Link" before.** From v0.1.0 the app has a new name and install folder, and the old version won't update to it. Uninstall the old version under Windows "Settings → Apps", install the new one and sign in with Steam again.
 
