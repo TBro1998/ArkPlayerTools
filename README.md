@@ -101,6 +101,8 @@ On slower connections, the button shows a progress indicator. If automatic sign-
 
 The tools under "Game tools" work without joining a room.
 
+**Show Player Tools in game.** Versions with an **F3** button in the title bar enable this global shortcut by default. Keep Player Tools running and press **F3** in game or in another app to return to your current page, even when minimised. Click **F3** in the title bar to turn the shortcut off or on. Player Tools remembers your choice. If you see **F3!**, free up F3 in the other app and click to retry.
+
 If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembers this choice for Graphics, Commands, Items & creatures, the console key in Input settings and the server list. Mixed rooms and player sites show servers for your game first. Click the connection at the bottom to return to your room or server.
 
 - **Display & controls** contains Graphics, Auto-clicker and Crosshair. ASE also has Game filters. Expand “Game folder & setup” for ReShade settings.
