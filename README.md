@@ -83,7 +83,9 @@ When the owner runs a player portal, "Portal" at the top shows the announcements
 
 Click the portal name at the top left to switch portals or paste an address. If the host leaves the name blank, it shows the first server's name, falling back to the address. Hover over an entry to see its address.
 
-Use HTTPS to protect sign-in and chat. Copy the full link from the host, including the certificate fingerprint (#tls-sha256=). After a certificate change, get a new link or rejoin the room.
+Open your profile to see your survivor and tribe map. Player Tools 0.2.6 and later support 2D map backgrounds and ASE 3D textures on older portals.
+
+Use HTTPS to protect sign-in and chat. Copy the full link from the host, including the certificate fingerprint (#tls-sha256=). If the fingerprint has changed, reopen the portal from the server details, get a fresh link from the host or rejoin the room. Once the new link loads, Player Tools merges older entries for the same portal. If the certificate has expired or is not valid yet, check the clock on your PC and ask the host to check the server clock and certificate.
 
 Shops and rewards use locally scanned item, creature and mod icons when available, with ARK Wiki as a fallback. Icons refresh when scanning finishes. Turn on the in-game overlay to choose a chat channel and a screen corner.
 
