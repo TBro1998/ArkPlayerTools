@@ -106,7 +106,7 @@ The tools under "Game tools" work without joining a room.
 If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembers this choice for Graphics, Commands, Items & creatures, the console key in Input settings and the server list. Mixed rooms and player sites show servers for your game first. Click the connection at the bottom to return to your room or server.
 
 - **Display & controls** contains Graphics, Auto-clicker and Crosshair. ASE also has Game filters. Expand “Game folder & setup” for ReShade settings.
-- **Game management** appears for ASE and includes Game version, Mod manager and Translation. Search mods by name or ID. Bulk unsubscribe applies to checked items in the current results.
+- **Game management** includes Game version, Mod manager and Translation for ASE. Search mods by name or ID. Bulk unsubscribe applies to checked items in the current results. Starting with v0.3.0, select ASA to try the experimental In-place update feature.
 - **Single player / admin** contains Commands, Items & creatures and Input settings. Open Input settings to manage admin logins, favourites, hotkeys and how commands are sent.
 
 ### Game commands
@@ -118,6 +118,14 @@ If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembe
 - **Input settings**: store a server's admin password (encrypted with Windows DPAPI, readable only by your Windows user) and type `EnableCheats` with one click; save favorite commands and bind one to a hotkey (F5–F12) that types it in the game
 
 Copy a generated command, or click "Type into game": Player Tools switches to ARK, opens the console, types the command and presses Enter. The console key is read from the game's `Input.ini`, falling back to the game defaults Tab (ASE) / ~ (ASA), and can be set by hand. On multiplayer servers you need to log in as admin first; in single player the commands work right away.
+
+### ASA in-place update (experimental)
+
+Use the public branch in a local Windows Steam library. Keep an independent copy of important saves. Exit ASA, sign in to Steam and pause the pending update before any data is downloaded or staged. Wait for both manifests to sync. Select ASA, then Game tools → Game management → In-place update → Analyze update. Check the download, game writes and space per drive. Let Steam finish updates already in progress.
+
+Choose Download and verify patch. Once ready, exit Steam from its menu and choose Back up and apply. The tool backs up local saves, settings and the installation record, patches the game in place and verifies changed files before updating the Steam record. Use Pause safely to stop. After an interruption, keep Steam and ASA closed, preserve the library’s `steamapps/ArkPlayerTools-ASA` folder and choose Resume update. The backups cover personal data and resuming the update. A full game rollback is unavailable. Power loss or corruption may require a fresh download.
+
+If Player Tools cannot update ASA and writing has yet to begin, we recommend [ArkPatch](https://github.com/weq060601-coder/ArkPatch). After an interrupted write, resume with the original tool before switching updaters.
 
 ### ASE version switching
 
@@ -195,6 +203,8 @@ On [arkfgf.com/paint](https://arkfgf.com/en/paint), turn an image into an in-gam
 Open an [issue](https://github.com/TBro1998/ArkPlayerTools/issues) in this repository.
 
 ## Credits
+
+Thanks to [Swintec/steam-inplace-patcher](https://github.com/Swintec/steam-inplace-patcher) for sharing the approach to chunk reuse and write ordering in large game files, and to [weq060601-coder/ArkPatch](https://github.com/weq060601-coder/ArkPatch) for sharing how to download chunks through the Steam client and resume interrupted updates.
 
 - Item and creature data comes from the [ARK Wiki](https://ark.wiki.gg) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); Chinese names come from the game's official translation. Content added by scanning is read from your own game files and stays on your computer
 - ARK and the in-game icons and names are owned by Studio Wildcard. ARKFGF Player Tools is a third-party tool and is not affiliated with Studio Wildcard
