@@ -77,6 +77,10 @@ The list has three tabs, “My servers”, “Wipe alerts” and “All servers�
 
 ### Player portal
 
+**Community chat.** Sign in with Steam and open chat after creating a character on a listed server. General spans maps. Tribe channels are specific to each server and tribe. On versions with Members, you can send direct messages and block or unblock players. Use the portal to reply, mention, search, recall, share photos and emoji, or link items from an available shop. Click the bell for Do not disturb.
+
+Enable Show in game and select a channel and corner. Versions with a shortcut selector default to F6 and support F5 through F12. In windowed or borderless mode, press the shortcut to type. Switch channels with an empty draft. Press Enter to send, Esc to return and PgUp or PgDn to scroll. The shortcut works during Do not disturb. Portal chat runs independently of ARK chat. Use ARK chat for game commands.
+
 **Chat commands.** When the host shares commands, open Chat commands in the portal to read the list and descriptions. Join the server and close game chat. Click Select, check the game and command at the bottom of Player Tools, then click Fill game chat. Add any arguments in ARK and press Enter to send. In a browser or older app, copy the command and paste it into game chat.
 
 Player Tools displays the portal website hosted by the server owner. Use the refresh button beside the portal name to load updates. The owner chooses which shops, activities and markets to enable.
