@@ -77,7 +77,7 @@ The list has three tabs, “My servers”, “Wipe alerts” and “All servers�
 
 ### Player portal
 
-**Community chat.** Sign in with Steam and open chat after creating a character on a listed server. General spans maps. Tribe channels are specific to each server and tribe. On versions with Members, you can send direct messages and block or unblock players. Use the portal to reply, mention, search, recall, share photos and emoji, or link items from an available shop. Click the bell for Do not disturb.
+**Community chat.** Sign in with Steam and open chat after creating a character on a listed server. General spans maps. Tribe channels are specific to each server and tribe. In the portal and in-game overlay, type up to 100 characters on one line and press Enter to send. On versions with Members, you can send direct messages and block or unblock players. Use the portal to reply, mention, search, recall, share photos and emoji, or link items from an available shop. Click the bell for Do not disturb.
 
 Enable Show in game and select a channel and corner. Versions with a shortcut selector default to F6 and support F5 through F12. In windowed or borderless mode, press the shortcut to type. Switch channels with an empty draft. Press Enter to send, Esc to return and PgUp or PgDn to scroll. The shortcut works during Do not disturb. Portal chat runs independently of ARK chat. Use ARK chat for game commands.
 
