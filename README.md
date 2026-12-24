@@ -77,6 +77,8 @@ The list has three tabs, “My servers”, “Wipe alerts” and “All servers�
 
 ### Player portal
 
+**Joining and game favourites.** Find your map under Servers on the portal home page. For a public ASE server in a browser, quit ARK, click **Enter game** and allow the browser to open Steam. In supported versions of Player Tools, click **Enter game / Add to favourites**, then choose either action at the bottom of the window. If ARK is already running, add the server and open **Join ARK → Favourites**. For a room, wait for a direct connection first. For a public ASA server, click **Copy command**, press Tab on the main menu, paste and press Enter.
+
 **Community chat.** Sign in with Steam and open chat after creating a character on a listed server. General spans maps. Tribe channels are specific to each server and tribe. In the portal and in-game overlay, type up to 100 characters on one line and press Enter to send. On versions with Members, you can send direct messages and block or unblock players. Use the portal to reply, mention, search, recall, share photos and emoji, or link items from an available shop. Click the bell for Do not disturb.
 
 Enable Show in game and select a channel and corner. In windowed or borderless mode, press **F6** to type and PgUp or PgDn to scroll by default. Click the key next to Show in game. If you see Open chat input, choose **Ctrl+Enter**, **Alt+Enter** or F1 through F12. You can also change both scrolling shortcuts. The older selector offers F5 through F12.
