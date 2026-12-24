@@ -212,6 +212,8 @@ On [arkfgf.com/paint](https://arkfgf.com/en/paint), turn an image into an in-gam
 
 ## Feedback
 
+[Join the players’ group on KOOK](https://kook.vip/NxguR4) (group ID 90170753).
+
 Open an [issue](https://github.com/TBro1998/ArkPlayerTools/issues) in this repository.
 
 ## Credits

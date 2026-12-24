@@ -213,6 +213,7 @@
 ## 反馈
 
 - 玩家 QQ 群：879898092
+- [加入玩家 KOOK 群](https://kook.vip/NxguR4)（群 ID 90170753）
 - 或者在本仓库提 [Issue](https://github.com/TBro1998/ArkPlayerTools/issues)
 
 ## 鸣谢
