@@ -79,7 +79,9 @@ The list has three tabs, “My servers”, “Wipe alerts” and “All servers�
 
 **Community chat.** Sign in with Steam and open chat after creating a character on a listed server. General spans maps. Tribe channels are specific to each server and tribe. In the portal and in-game overlay, type up to 100 characters on one line and press Enter to send. On versions with Members, you can send direct messages and block or unblock players. Use the portal to reply, mention, search, recall, share photos and emoji, or link items from an available shop. Click the bell for Do not disturb.
 
-Enable Show in game and select a channel and corner. Versions with a shortcut selector default to F6 and support F5 through F12. In windowed or borderless mode, press the shortcut to type. Switch channels with an empty draft. Press Enter to send, Esc to return and PgUp or PgDn to scroll. The shortcut works during Do not disturb. Portal chat runs independently of ARK chat. Use ARK chat for game commands.
+Enable Show in game and select a channel and corner. In windowed or borderless mode, press **F6** to type and PgUp or PgDn to scroll by default. Click the key next to Show in game. If you see Open chat input, choose **Ctrl+Enter**, **Alt+Enter** or F1 through F12. You can also change both scrolling shortcuts. The older selector offers F5 through F12.
+
+Switch channels with an empty draft. Press Enter alone to send and Esc to return. The shortcut works during Do not disturb. Portal chat runs independently of ARK chat. Use ARK chat for game commands.
 
 **Chat commands.** When the host shares commands, open Chat commands in the portal to read the list and descriptions. Join the server and close game chat. Click Select, check the game and command at the bottom of Player Tools, then click Fill game chat. Add any arguments in ARK and press Enter to send. In a browser or older app, copy the command and paste it into game chat.
 
@@ -109,7 +111,7 @@ On slower connections, the button shows a progress indicator. If automatic sign-
 
 The tools under "Game tools" work without joining a room.
 
-**Show Player Tools in game.** Versions with an **F3** button in the title bar enable this global shortcut by default. Keep Player Tools running and press **F3** in game or in another app to return to your current page, even when minimised. Click **F3** in the title bar to turn the shortcut off or on. Player Tools remembers your choice. If you see **F3!**, free up F3 in the other app and click to retry.
+**Show Player Tools in game.** Keep Player Tools running and press **F3** in game or in another app to return to your current page, even when minimised. If the title bar key has a dropdown arrow, click it to choose F1 through F12 or uncheck Enable global shortcut. In older versions, click F3 to toggle it. Player Tools remembers your choice. If you see **!**, click the key for details, then choose a different key or free it up and retry. Use separate shortcuts for the main window, chat, auto clicker and favourite command.
 
 If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembers this choice for Graphics, Commands, Items & creatures, the console key in Input settings and the server list. Mixed rooms and player sites show servers for your game first. Click the connection at the bottom to return to your room or server.
 
@@ -123,7 +125,7 @@ If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembe
 
 - **Command library**: browse by category or search for commands such as fly, god mode, gear kits, taming, teleport, weather, kick and ban. Click a tile in the grid to see the description and fill in parameters in a floating panel. Click the same tile again or press Esc to close it. Commands that delete things or affect other players are marked "Dangerous" and ask for confirmation
 - **Items and creatures**: search items and creatures by English or Chinese name (with icons and categories), choose quantity, quality, blueprint and target player, or level and tamed/wild, and get `GiveItem`, `GMSummon` / `SpawnDino` and similar commands. ASE and ASA are listed separately; ASA-only content isn't shown for ASE. Items and creatures from the mods you subscribed to, and new content the built-in list doesn't have yet, are added by scanning the game installed on your computer (tagged Mod; they all live under the Mod category, where you can pick which mod to show; icon availability depends on the local scan). On ASA only mod content is added, with names made from the class names
-- **Input settings**: store a server's admin password (encrypted with Windows DPAPI, readable only by your Windows user) and type `EnableCheats` with one click; save favorite commands and bind one to a hotkey (F5–F12) that types it in the game
+- **Input settings**: store a server's admin password (encrypted with Windows DPAPI, readable only by your Windows user) and type `EnableCheats` with one click. Save favorite commands and bind one to a hotkey (F1–F12, F5–F12 in older versions) that types it in the game
 
 Copy a generated command, or click "Type into game": Player Tools switches to ARK, opens the console, types the command and presses Enter. The console key is read from the game's `Input.ini`, falling back to the game defaults Tab (ASE) / ~ (ASA), and can be set by hand. On multiplayer servers you need to log in as admin first; in single player the commands work right away.
 
@@ -178,7 +180,7 @@ On builds with category tabs, open **Selected** to review your choices. For ASE,
 
 ### Clicker · Crosshair
 
-- **Auto clicker**: toggle with a hotkey (F8 by default, F5–F12 available) to click the left or right mouse button or a key repeatedly, or hold it down. By default it only clicks while the ARK window is in front, and pauses and releases held keys when you switch away
+- **Auto clicker**: toggle with a hotkey (F8 by default, F1–F12 available, F5–F12 in older versions) to click the left or right mouse button or a key repeatedly, or hold it down. By default it only clicks while the ARK window is in front, and pauses and releases held keys when you switch away
 - **Crosshair**: shows a crosshair at the exact center of the game window, in six styles (cross, gap cross, T, dot, circle, circle + dot) with adjustable color, size and thickness and an optional black outline. It shows even when the game isn't focused and sticks to the game window: windows that cover the game cover the crosshair too, and it follows the game window in windowed mode. Run the game in borderless or windowed mode — it isn't visible in exclusive fullscreen
 
 Graphics tweaks, the auto clicker and the crosshair only affect your own computer. Servers have their own rules, so check that the server allows them.
