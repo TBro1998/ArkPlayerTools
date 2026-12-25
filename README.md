@@ -79,7 +79,7 @@ The list has three tabs, “My servers”, “Wipe alerts” and “All servers�
 
 **Joining and game favourites.** Find your map under Servers on the portal home page. For a public ASE server in a browser, quit ARK, click **Enter game** and allow the browser to open Steam. In supported versions of Player Tools, click **Enter game / Add to favourites**, then choose either action at the bottom of the window. If ARK is already running, add the server and open **Join ARK → Favourites**. For a room, wait for a direct connection first. For a public ASA server, click **Copy command**, press Tab on the main menu, paste and press Enter.
 
-**Community chat.** Sign in with Steam and open chat after creating a character on a listed server. General spans maps. Tribe channels are specific to each server and tribe. In the portal and in-game overlay, type up to 100 characters on one line and press Enter to send. On versions with Members, you can send direct messages and block or unblock players. Use the portal to reply, mention, search, recall, share photos and emoji, or link items from an available shop. Click the bell for Do not disturb.
+**Community chat.** Sign in with the same Steam account you use in game. Portals with automatic map detection show your survivor name in chat and your Steam name as secondary profile information. Shops, chat, events and draws require one online survivor. The portal follows your map after transfers. You can read chat while the save syncs. If you see a chat cooldown, send your message again once your survivor name appears. General spans maps. Tribe channels are specific to each server and tribe. In the portal and in-game overlay, type up to 100 characters on one line and press Enter to send. On versions with Members, you can send direct messages and block or unblock players. Use the portal to reply, mention, search, recall, share photos and emoji, or link items from an available shop. Click the bell for Do not disturb.
 
 Enable Show in game and select a channel and corner. In windowed or borderless mode, press **F6** to type and PgUp or PgDn to scroll by default. Click the key next to Show in game. If you see Open chat input, choose **Ctrl+Enter**, **Alt+Enter** or F1 through F12. You can also change both scrolling shortcuts. The older selector offers F5 through F12.
 
@@ -103,7 +103,7 @@ Shops and rewards use locally scanned item, creature and mod icons when availabl
 
 Switch Steam accounts in the Player Tools header to switch portal accounts. If you are signed in to Player Tools, you are signed in to supported portals automatically and can see your points in the shop. The portal only receives an identity token that is valid for that portal, never your arkfgf.com sign-in.
 
-Blue tiles highlight items you can buy or claim. Grey tiles show a points shortfall, a level requirement or a kit restriction. Levels come from the selected map’s save. The game checks permission groups.
+Blue tiles highlight items you can buy or claim. Grey tiles show a points shortfall, a level requirement or a kit restriction. Levels come from the current map’s save. The game checks permission groups.
 
 Choose **Open in browser** to sign in automatically on supported HTTP and HTTPS portals. Player Tools and the browser must use the same network connection. If the browser is already signed in, it keeps the current account. HTTP sends login data in plain text.
 
