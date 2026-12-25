@@ -121,6 +121,15 @@ If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembe
 - **Game management** includes Game version, Mod manager and Translation for ASE. Search mods by name or ID. Bulk unsubscribe applies to checked items in the current results. Starting with v0.3.0, select ASA to try the experimental In-place update feature.
 - **Single player / admin** contains Commands, Items & creatures and Input settings. Open Input settings to manage admin logins, favourites, hotkeys and how commands are sent.
 
+### Game maps (ASE)
+
+Starting with v0.4.0, choose ASE and open **Game tools → Display & controls → Game maps**. Player Tools reads installed official maps and compatible Workshop maps from the local Steam installation. Use the refresh button beside the map selector to rescan after installing or updating a map.
+
+- Search Nodes in English or Chinese. Choose metal deposits, oil veins, water veins or gas veins to find specific locations. Search for materials such as rare flowers, sap, gems, element ore or ambergris to see possible sources including byproducts. Harvests depend on the tool or creature used. Counts show source instances. An asterisk means the map samples dense sources by area.
+- Scroll to zoom, drag to pan and click to save a pin locally for that map. Select resources and hover over a node to see latitude, longitude and height. Under Dinos, search by English or Chinese name or class, then select a species to see possible spawn areas in red. Server settings, mods and harvesting affect what you find in game.
+- Select the correct map, run `ccc` in the game console and click **Import CCC**. The arrow shows the position and heading copied at that moment. Repeat after changing servers or maps.
+- Turn on **Minimap** in windowed or borderless mode. Settings control the corner, zoom, opacity and shape. If you enable **Auto-import CCC**, the minimap checks new clipboard coordinates while ASE has focus. Run `ccc` for each update. The time shows the last import.
+
 ### Game commands
 
 ![Game commands: command library, items and creatures](images/link-gamecode.png)
