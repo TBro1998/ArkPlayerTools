@@ -135,9 +135,17 @@
 
 适用于 Windows 本地 Steam 库的 ASA 公开分支。先另存重要存档。退出游戏，登录 Steam，在下载或暂存数据前暂停此次更新，等待新旧清单同步。选择 ASA，进入「游戏工具 → 游戏管理 → 原地更新」，点「分析更新」，核对下载量、写入量和各盘剩余空间。已经开始下载或暂存的任务请继续用 Steam 更新。
 
+v0.3.5 起支持以下三种下载方式。多个游戏库可点「选择 ASA 目录」，选择 Steam 库中 `steamapps/common` 下的 ASA 游戏文件夹。
+
+- **Steam 队列**使用已暂停的更新和本地新旧内容清单。
+- **同账号独立下载**适合更新尚未排队、公开版本和新旧清单已同步的情况。玩家工具与 Steam 桌面客户端需登录同一 Steam 账号。工具独立安排补丁块，Steam 客户端负责授权和传输。下载期间保持 Steam 登录。
+- **Steam 预下载**使用 Steam 准备更新时生成的差分标记。请在传输或暂存前暂停。缺少清单时先等待 Steam 同步。
+
+「更新内容与记录」列出本体与已安装 DLC 的更新情况。剩余下载量扣除了已校验缓存，速度和时间按新收到的补丁块估算。文件改写量可能远大于下载量，磁盘空间请看每个盘的预计需求。
+
 点「下载并校验补丁」，就绪后从 Steam 菜单退出，再点「备份并开始写入」。工具备份本地存档、配置和安装记录，直接修改游戏文件，回读校验通过后更新 Steam 安装记录。需要暂停时点「安全暂停」。中断后保持 Steam 和游戏关闭，保留游戏库下的 `steamapps/ArkPlayerTools-ASA`，重开工具点「恢复写入」。备份用于保护个人数据和继续任务，无法一键回退整个游戏。异常断电或文件损坏可能需要重新下载。
 
-如果本工具无法更新，且尚未写入游戏文件，推荐试试 [ArkPatch](https://github.com/weq060601-coder/ArkPatch)。写入中断时请先用原工具恢复，避免两个工具同时修改同一份游戏。
+如果本工具无法更新，且尚未写入游戏文件，推荐试试 [ARK 更新助手](https://github.com/Sylvanysc/ARK-Update-Assistant) 或 [ArkPatch](https://github.com/weq060601-coder/ArkPatch)。写入中断时请先用原工具恢复，避免两个工具同时修改同一份游戏。
 
 ### 生存进化（ASE）版本切换
 
@@ -218,7 +226,7 @@
 
 ## 鸣谢
 
-感谢 [Swintec/steam-inplace-patcher](https://github.com/Swintec/steam-inplace-patcher) 分享大型游戏文件的数据块复用和写入调度思路，感谢 [weq060601-coder/ArkPatch](https://github.com/weq060601-coder/ArkPatch) 分享通过 Steam 客户端下载补丁和恢复中断任务的设计。
+感谢 [Swintec/steam-inplace-patcher](https://github.com/Swintec/steam-inplace-patcher) 分享大型游戏文件的数据块复用和写入调度思路，感谢 [weq060601-coder/ArkPatch](https://github.com/weq060601-coder/ArkPatch) 分享通过 Steam 客户端下载补丁和恢复中断任务的设计。感谢 [Sylvanysc/ARK-Update-Assistant](https://github.com/Sylvanysc/ARK-Update-Assistant) 分享下载调度、临时空间复用与文件改名处理的思路。
 
 ## 版权说明
 

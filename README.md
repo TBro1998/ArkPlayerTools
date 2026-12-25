@@ -135,9 +135,17 @@ Copy a generated command, or click "Type into game": Player Tools switches to AR
 
 Use the public branch in a local Windows Steam library. Keep an independent copy of important saves. Exit ASA, sign in to Steam and pause the pending update before any data is downloaded or staged. Wait for both manifests to sync. Select ASA, then Game tools → Game management → In-place update → Analyze update. Check the download, game writes and space per drive. Let Steam finish updates already in progress.
 
+Starting with v0.3.5, choose a download mode and use **Select ASA folder** to pick the game directory under the library’s steamapps/common if you have multiple libraries.
+
+- **Steam queue** uses the paused update and both local manifests.
+- **Same-account download** can plan an update before it is queued when Steam has synced the public build and both manifests. Sign in to the same account in Player Tools and the Steam desktop client. Player Tools schedules the blocks. Keep Steam signed in for authorization and transfer.
+- **Steam pre-download** uses the delta markers Steam creates while preparing the update. Pause before any transfer or staging. Wait for Steam to sync missing manifests.
+
+**Update details and activity** shows changes to the base game and installed DLC. Remaining download excludes verified cached blocks. Speed and time estimates use newly delivered blocks. Game writes can be much larger than the download. Check the space needed on each drive.
+
 Choose Download and verify patch. Once ready, exit Steam from its menu and choose Back up and apply. The tool backs up local saves, settings and the installation record, patches the game in place and verifies changed files before updating the Steam record. Use Pause safely to stop. After an interruption, keep Steam and ASA closed, preserve the library’s `steamapps/ArkPlayerTools-ASA` folder and choose Resume update. The backups cover personal data and resuming the update. A full game rollback is unavailable. Power loss or corruption may require a fresh download.
 
-If Player Tools cannot update ASA and writing has yet to begin, we recommend [ArkPatch](https://github.com/weq060601-coder/ArkPatch). After an interrupted write, resume with the original tool before switching updaters.
+If Player Tools cannot update ASA and writing has yet to begin, we recommend [ARK Update Assistant](https://github.com/Sylvanysc/ARK-Update-Assistant) or [ArkPatch](https://github.com/weq060601-coder/ArkPatch). After an interrupted write, resume with the original tool before switching updaters.
 
 ### ASE version switching
 
@@ -218,7 +226,7 @@ Open an [issue](https://github.com/TBro1998/ArkPlayerTools/issues) in this repos
 
 ## Credits
 
-Thanks to [Swintec/steam-inplace-patcher](https://github.com/Swintec/steam-inplace-patcher) for sharing the approach to chunk reuse and write ordering in large game files, and to [weq060601-coder/ArkPatch](https://github.com/weq060601-coder/ArkPatch) for sharing how to download chunks through the Steam client and resume interrupted updates.
+Thanks to [Swintec/steam-inplace-patcher](https://github.com/Swintec/steam-inplace-patcher) for sharing the approach to chunk reuse and write ordering in large game files, and to [weq060601-coder/ArkPatch](https://github.com/weq060601-coder/ArkPatch) for sharing how to download chunks through the Steam client and resume interrupted updates. Thanks to [Sylvanysc/ARK-Update-Assistant](https://github.com/Sylvanysc/ARK-Update-Assistant) for the ideas behind download scheduling, temporary space reuse and rename handling.
 
 - Item and creature data comes from the [ARK Wiki](https://ark.wiki.gg) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); Chinese names come from the game's official translation. Content added by scanning is read from your own game files and stays on your computer
 - ARK and the in-game icons and names are owned by Studio Wildcard. ARKFGF Player Tools is a third-party tool and is not affiliated with Studio Wildcard
