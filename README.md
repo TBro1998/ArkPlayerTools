@@ -117,13 +117,20 @@ The tools under "Game tools" work without joining a room.
 
 If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembers this choice for Graphics, Commands, Items & creatures, the console key in Input settings and the server list. Mixed rooms and player sites show servers for your game first. Click the connection at the bottom to return to your room or server.
 
-- **Display & controls** contains Graphics, Auto-clicker and Crosshair. ASE also has Game filters. Expand “Game folder & setup” for ReShade settings.
+- **Display & controls** contains Auto-clicker, Crosshair and Graphics. ASE also has Game filters. Expand “Game folder & setup” for ReShade settings.
+- **Game reference** is the second group from v0.4.6 onward. It contains Game maps and, for ASE, Mission rewards.
 - **Game management** includes Game version, Mod manager and Translation for ASE. Search mods by name or ID. Bulk unsubscribe applies to checked items in the current results. Starting with v0.3.0, select ASA to try the experimental In-place update feature.
 - **Single player / admin** contains Commands, Items & creatures and Input settings. Open Input settings to manage admin logins, favourites, hotkeys and how commands are sent.
 
+### Mission rewards (ASE)
+
+In builds with the Game reference group, choose **ASE → Game tools → Game reference → Mission rewards**. Browse 72 missions from Genesis 1 and 2 by map and difficulty (Gamma, Beta or Alpha). Search by English or Chinese mission name, or enter an item such as “Rex Saddle” to find missions. Mission pool matches appear first. Select **Show full reward pools** to see other possible items and expand **Shared pool** for rewards common to several missions.
+
+The built-in list shows quantities, quality, blueprint settings and hexagons from the game files. Weights affect selection. Actual rewards depend on server settings. Some missions still need in-game verification, as indicated in the tool.
+
 ### Game maps (ASE)
 
-Starting with v0.4.0, choose ASE and open **Game tools → Display & controls → Game maps**. Player Tools reads installed official maps and compatible Workshop maps from the local Steam installation. Use the refresh button beside the map selector to rescan after installing or updating a map.
+Starting with v0.4.0, choose ASE and open **Game tools → Game reference → Game maps** (under Display & controls in older builds). Player Tools reads installed official maps and compatible Workshop maps from the local Steam installation. Use the refresh button beside the map selector to rescan after installing or updating a map.
 
 - Search Nodes in English or Chinese. Choose metal deposits, oil veins, water veins or gas veins to find specific locations. Search for materials such as rare flowers, sap, gems, element ore or ambergris to see possible sources including byproducts. Harvests depend on the tool or creature used. Counts show source instances. An asterisk means the map samples dense sources by area.
 - Starting with v0.4.2, **Dense harvests** starts collapsed at the bottom of the list. Expand it or search for berries, seeds, stone, flint, wood, fiber, thatch or any material marked with an asterisk. **Show listed nodes** selects only visible entries. Collapsing the group keeps selected nodes on both maps.
@@ -134,7 +141,7 @@ Starting with v0.4.0, choose ASE and open **Game tools → Display & controls �
 
 ### Game maps (ASA)
 
-Starting with v0.4.2, choose ASA and open **Game tools → Display & controls → Game maps**. Player Tools reads maps for The Island, Scorched Earth, Aberration, Extinction, Genesis and Dragontopia from the local Steam installation. Scroll to zoom, drag to pan and click to save a pin. If you see a grid, you can import a north-up PNG, JPEG or WebP image spanning 0–100 on both axes.
+Starting with v0.4.2, choose ASA and open **Game tools → Game reference → Game maps** (under Display & controls in older builds). Player Tools reads maps for The Island, Scorched Earth, Aberration, Extinction, Genesis and Dragontopia from the local Steam installation. Scroll to zoom, drag to pan and click to save a pin. If you see a grid, you can import a north-up PNG, JPEG or WebP image spanning 0–100 on both axes.
 
 From v0.4.3, choosing a map scans its installed level files. We verified the layers on The Island. Coverage on other maps depends on the data available in your installation. If only the map image appears, install the corresponding map in Steam and click the refresh button beside **Local map**.
 
