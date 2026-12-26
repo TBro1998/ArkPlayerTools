@@ -133,9 +133,14 @@ Starting with v0.4.0, choose ASE and open **Game tools → Display & controls �
 
 ### Game maps (ASA)
 
-Starting with v0.4.2, choose ASA and open **Game tools → Display & controls → Game maps**. Player Tools reads maps for The Island, Scorched Earth, Aberration, Extinction, Genesis and Dragontopia from the local Steam installation. Scroll to zoom, drag to pan and click to save a pin. If you see a grid, you can import a north-up PNG, JPEG or WebP image spanning 0–100 on both axes. ASA resource and creature spawn layers are pending.
+Starting with v0.4.2, choose ASA and open **Game tools → Display & controls → Game maps**. Player Tools reads maps for The Island, Scorched Earth, Aberration, Extinction, Genesis and Dragontopia from the local Steam installation. Scroll to zoom, drag to pan and click to save a pin. If you see a grid, you can import a north-up PNG, JPEG or WebP image spanning 0–100 on both axes.
 
-Live tracking and the in-game minimap run in the separate ARKFGF ASA Atlas app. Testing requires an approved Overwolf developer account. Click **Open Overwolf app folder** and load `manifest.json` in Overwolf's developer options. Move your character in game. Once coordinates appear, click them to follow your character or drag to stop following. Click **Minimap** to enable the overlay. Each app saves its own pins and imported images. Tracking and the overlay have only been tested with simulated events so far.
+From v0.4.3, choosing a map scans its installed level files. We verified the layers on The Island. Coverage on other maps depends on the data available in your installation. If only the map image appears, install the corresponding map in Steam and click the refresh button beside **Local map**.
+
+- Under **Nodes**, select metal, crystal, obsidian, oil or pearls. Hover over a node for coordinates. Expand **Dense harvests** or search directly for common materials.
+- Under **Dinos**, search by name or class and click a creature to see possible spawn areas in red. You can display these alongside resource nodes. Settings, mods and harvesting affect what you find in game.
+
+Live tracking and the in-game minimap run in the separate ARKFGF ASA Atlas app. Testing requires an approved Overwolf developer account. After scanning, click **Open Overwolf app folder** and load `manifest.json` in Overwolf's developer options. Select layers in Atlas and enable **Minimap** to show them in the overlay. Move your character in game. Once coordinates appear, click them to follow your character or drag to stop following. After installing another map, rescan and load the updated folder. Each app saves its own pins and imported images. Tracking and the overlay have only been tested with simulated events so far.
 
 ### Game commands
 
