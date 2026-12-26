@@ -118,9 +118,17 @@ The tools under "Game tools" work without joining a room.
 If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembers this choice for Graphics, Commands, Items & creatures, the console key in Input settings and the server list. Mixed rooms and player sites show servers for your game first. Click the connection at the bottom to return to your room or server.
 
 - **Display & controls** contains Auto-clicker, Crosshair and Graphics. ASE also has Game filters. Expand “Game folder & setup” for ReShade settings.
-- **Game reference** is the second group from v0.4.6 onward. It contains Game maps and, for ASE, Mission rewards.
+- **Game reference** is the second group from v0.4.6 onward. Builds with separate guides list Game maps, Item guide, Creature guide and, for ASE, Mission rewards.
 - **Game management** includes Game version, Mod manager and Translation for ASE. Search mods by name or ID. Bulk unsubscribe applies to checked items in the current results. Starting with v0.3.0, select ASA to try the experimental In-place update feature.
-- **Single player / admin** contains Commands, Items & creatures and Input settings. Open Input settings to manage admin logins, favourites, hotkeys and how commands are sent.
+- **Single player / admin** contains Commands and Input settings. In v0.4.6 and earlier, Items & creatures is also here. Open Input settings to manage admin logins, favourites, hotkeys and how commands are sent.
+
+### Item guide and Creature guide
+
+In builds with separate guides, open Game reference and search by English name, Chinese name or class. Open an entry to copy its class and blueprint path or select Admin commands to generate a spawn command. Anyone can browse the guides.
+
+- **Item guide (ASE)** After the local scan, check weight, engrams, equipment, consumable effects or structure stats. Under Recipe, set a target quantity and expand subrecipes to calculate batches, yield, material amounts and known weight. Sources links to drops, supply crates and Genesis missions. Uses shows recipes and related entries.
+- **Creature guide (ASE)** Look up stats, growth, equipment, food, breeding, weight reduction and loot. Adjust level, weapon damage and rates to estimate knockout, feeding and maturation. Local blueprints and built-in data cover different species. Special taming methods, server settings and mods can affect results.
+- **Distribution (ASE / ASA)** Open Game maps from a creature or resource and switch installed maps to see possible spawn areas or resource nodes. ASA supports lookup, blueprint paths, maps and admin commands.
 
 ### Mission rewards (ASE)
 
@@ -157,7 +165,7 @@ Live tracking and the in-game minimap run in the separate ARKFGF ASA Atlas app. 
 
 - **Command library**: browse by category or search for commands such as fly, god mode, gear kits, taming, teleport, weather, kick and ban. Click a tile in the grid to see the description and fill in parameters in a floating panel. Click the same tile again or press Esc to close it. Commands that delete things or affect other players are marked "Dangerous" and ask for confirmation
 - **Items and creatures**: search items and creatures by English or Chinese name (with icons and categories), choose quantity, quality, blueprint and target player, or level and tamed/wild, and get `GiveItem`, `GMSummon` / `SpawnDino` and similar commands. ASE and ASA are listed separately; ASA-only content isn't shown for ASE. Items and creatures from the mods you subscribed to, and new content the built-in list doesn't have yet, are added by scanning the game installed on your computer (tagged Mod; they all live under the Mod category, where you can pick which mod to show; icon availability depends on the local scan). On ASA only mod content is added, with names made from the class names
-- **Crafting materials (ASE)** — In Items & creatures, wait for the local scan to finish. Search for a finished item such as Red Coloring or Basic Kibble and click its icon to see the materials, amounts and yield per craft. This includes recipes the tool can read from installed mods. Anyone can view recipes. Spawn quantity only affects the command. Click Scan again after updating the game or a mod.
+- **Crafting materials (ASE)** — In Item guide (Items & creatures in older builds), wait for the local scan to finish. Search for a finished item such as Red Coloring or Basic Kibble and click its icon to see the materials, amounts and yield per craft. This includes recipes the tool can read from installed mods. Spawn quantity only affects the command. Click Scan again after updating the game or a mod.
 - **Input settings**: store a server's admin password (encrypted with Windows DPAPI, readable only by your Windows user) and type `EnableCheats` with one click. Save favorite commands and bind one to a hotkey (F1–F12, F5–F12 in older versions) that types it in the game
 
 Copy a generated command, or click "Type into game": Player Tools switches to ARK, opens the console, types the command and presses Enter. The console key is read from the game's `Input.ini`, falling back to the game defaults Tab (ASE) / ~ (ASA), and can be set by hand. On multiplayer servers you need to log in as admin first; in single player the commands work right away.
