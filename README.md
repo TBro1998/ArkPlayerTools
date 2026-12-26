@@ -131,6 +131,14 @@ In builds with separate guides, open Game reference and search by English name, 
 - **Distribution (ASE / ASA)** Open Game maps from a creature or resource and switch installed maps to see possible spawn areas or resource nodes.
 - **ASA features** Open Traits on a creature to search by name or effect, compare three tiers and plan five slots within stack limits. Follow the Gene Scanner or Gene Storage links for recipes. Buildings such as Stone Wall list their alternate forms.
 
+### Inheritance simulator and mutation calculator (ASA)
+
+Choose **ASA → Game tools → Game reference → Creature guide**, open a creature and select **Breeding**.
+
+- **Inheritance simulator** Enter both parents’ base and mutation points, excluding manual levels and imprinting. Choose High, Low or Either for each stat. Check the level range and the chance of meeting all goals, or simulate one offspring.
+- **Mutation calculator** For each parent, add both sides of its ancestry counter. Enter each total and choose a target stat to see mutation odds, the chance of also meeting inheritance goals and the estimated number of births. Blank fields count as zero. Check Include oxygen for species that use it.
+- Under Breeding traits or Traits, choose Robust, Frail and Mutable tiers for each parent. Both calculators use the same inputs for the current creature. Open Rules and assumptions to review the estimates and limits.
+
 ### Mission rewards (ASE / ASA)
 
 Open **Game tools → Game reference → Mission rewards**. ASE covers 72 missions from Genesis 1 and 2. Builds with detailed ASA guides include 55 Genesis 1 missions for ASA. Both games support filtering by difficulty (Gamma, Beta or Alpha). Search by English or Chinese mission name, or enter an item such as “Rex Saddle” to find missions. Mission pool matches appear first. Select **Show full reward pools** to see other possible items and expand **Shared pool** for rewards common to several missions.
