@@ -126,9 +126,16 @@ If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembe
 Starting with v0.4.0, choose ASE and open **Game tools → Display & controls → Game maps**. Player Tools reads installed official maps and compatible Workshop maps from the local Steam installation. Use the refresh button beside the map selector to rescan after installing or updating a map.
 
 - Search Nodes in English or Chinese. Choose metal deposits, oil veins, water veins or gas veins to find specific locations. Search for materials such as rare flowers, sap, gems, element ore or ambergris to see possible sources including byproducts. Harvests depend on the tool or creature used. Counts show source instances. An asterisk means the map samples dense sources by area.
+- Starting with v0.4.2, **Dense harvests** starts collapsed at the bottom of the list. Expand it or search for berries, seeds, stone, flint, wood, fiber, thatch or any material marked with an asterisk. **Show listed nodes** selects only visible entries. Collapsing the group keeps selected nodes on both maps.
 - Scroll to zoom, drag to pan and click to save a pin locally for that map. Select resources and hover over a node to see latitude, longitude and height. Under Dinos, search by English or Chinese name or class, then select a species to see possible spawn areas in red. Server settings, mods and harvesting affect what you find in game.
 - Select the correct map, run `ccc` in the game console and click **Import CCC**. The arrow shows the position and heading copied at that moment. Repeat after changing servers or maps.
 - Turn on **Minimap** in windowed or borderless mode. Settings control the corner, zoom, opacity and shape. If you enable **Auto-import CCC**, the minimap checks new clipboard coordinates while ASE has focus. Run `ccc` for each update. The time shows the last import.
+
+### Game maps (ASA)
+
+Starting with v0.4.2, choose ASA and open **Game tools → Display & controls → Game maps**. Player Tools reads maps for The Island, Scorched Earth, Aberration, Extinction, Genesis and Dragontopia from the local Steam installation. Scroll to zoom, drag to pan and click to save a pin. If you see a grid, you can import a north-up PNG, JPEG or WebP image spanning 0–100 on both axes. ASA resource and creature spawn layers are pending.
+
+Live tracking and the in-game minimap run in the separate ARKFGF ASA Atlas app. Testing requires an approved Overwolf developer account. Click **Open Overwolf app folder** and load `manifest.json` in Overwolf's developer options. Move your character in game. Once coordinates appear, click them to follow your character or drag to stop following. Click **Minimap** to enable the overlay. Each app saves its own pins and imported images. Tracking and the overlay have only been tested with simulated events so far.
 
 ### Game commands
 
