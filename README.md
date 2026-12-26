@@ -118,30 +118,30 @@ The tools under "Game tools" work without joining a room.
 If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembers this choice for Graphics, Commands, Items & creatures, the console key in Input settings and the server list. Mixed rooms and player sites show servers for your game first. Click the connection at the bottom to return to your room or server.
 
 - **Display & controls** contains Auto-clicker, Crosshair and Graphics. ASE also has Game filters. Expand “Game folder & setup” for ReShade settings.
-- **Game reference** is the second group from v0.4.6 onward. Builds with detailed ASA guides list Game maps, Item guide, Creature guide and Mission rewards for both games.
+- **Game reference** is the second group from v0.4.6 onward. From v0.4.7, it lists Game maps, Item guide, Creature guide and Mission rewards for both games.
 - **Game management** includes Game version, Mod manager and Translation for ASE. Search mods by name or ID. Bulk unsubscribe applies to checked items in the current results. Starting with v0.3.0, select ASA to try the experimental In-place update feature.
 - **Single player / admin** contains Commands and Input settings. In v0.4.6 and earlier, Items & creatures is also here. Open Input settings to manage admin logins, favourites, hotkeys and how commands are sent.
 
 ### Item guide and Creature guide
 
-In builds with separate guides, open Game reference and search by English name, Chinese name or class. Open an entry to copy its class and blueprint path or select Admin commands to generate a spawn command. Anyone can browse the guides.
+From v0.4.7, open Game reference and search by English name, Chinese name or class. Open an entry to copy its class and blueprint path or select Admin commands to generate a spawn command. Anyone can browse the guides.
 
 - **Item guide (ASE / ASA)** After the local scan, check weight, engrams, equipment, consumable effects or structure stats. Under Recipe, set a target quantity and expand subrecipes to calculate batches, yield, material amounts and known weight. Sources links to drops, supply crates and Genesis missions. Uses shows recipes and related entries.
 - **Creature guide (ASE / ASA)** Look up stats, growth, equipment, food, breeding, weight reduction and loot. Adjust level, weapon damage and rates to estimate knockout, feeding and maturation. Local blueprints and built-in data cover different species. Special taming methods, server settings and mods can affect results.
 - **Distribution (ASE / ASA)** Open Game maps from a creature or resource and switch installed maps to see possible spawn areas or resource nodes.
 - **ASA features** Open Traits on a creature to search by name or effect, compare three tiers and plan five slots within stack limits. Follow the Gene Scanner or Gene Storage links for recipes. Buildings such as Stone Wall list their alternate forms.
 
-### Inheritance simulator and mutation calculator (ASA)
+### Inheritance simulator and mutation calculator (ASE / ASA)
 
-Choose **ASA → Game tools → Game reference → Creature guide**, open a creature and select **Breeding**.
+From v0.4.7, choose ASE or ASA, open **Game tools → Game reference → Creature guide** and select **Breeding** on a creature.
 
-- **Inheritance simulator** Enter both parents’ base and mutation points, excluding manual levels and imprinting. Choose High, Low or Either for each stat. Check the level range and the chance of meeting all goals, or simulate one offspring.
-- **Mutation calculator** For each parent, add both sides of its ancestry counter. Enter each total and choose a target stat to see mutation odds, the chance of also meeting inheritance goals and the estimated number of births. Blank fields count as zero. Check Include oxygen for species that use it.
-- Under Breeding traits or Traits, choose Robust, Frail and Mutable tiers for each parent. Both calculators use the same inputs for the current creature. Open Rules and assumptions to review the estimates and limits.
+- **Inheritance simulator** For ASE, enter each parent’s combined points including existing mutations. For ASA, enter base and mutation points separately. Exclude manual levels and imprinting in both games. Choose High, Low or Either for each stat. Check the level range and the chance of meeting all goals, or simulate one offspring.
+- **Mutation calculator** For each parent, add both sides of its ancestry counter. Enter each total and choose a target stat to see mutation odds, the chance of also meeting inheritance goals and the estimated number of births. Blank fields count as zero. Adjust Include oxygen and, for ASE, Include speed to match the species. Speed points count toward level but usually give no movement speed gain.
+- **ASA traits** Under Breeding traits or Traits, choose Robust, Frail and Mutable tiers for each parent. Both calculators use the same inputs for the current creature. Open Rules and assumptions to review the estimates and limits.
 
 ### Mission rewards (ASE / ASA)
 
-Open **Game tools → Game reference → Mission rewards**. ASE covers 72 missions from Genesis 1 and 2. Builds with detailed ASA guides include 55 Genesis 1 missions for ASA. Both games support filtering by difficulty (Gamma, Beta or Alpha). Search by English or Chinese mission name, or enter an item such as “Rex Saddle” to find missions. Mission pool matches appear first. Select **Show full reward pools** to see other possible items and expand **Shared pool** for rewards common to several missions.
+Open **Game tools → Game reference → Mission rewards**. ASE covers 72 missions from Genesis 1 and 2. From v0.4.7, the list includes 55 Genesis 1 missions for ASA. Both games support filtering by difficulty (Gamma, Beta or Alpha). Search by English or Chinese mission name, or enter an item such as “Rex Saddle” to find missions. Mission pool matches appear first. Select **Show full reward pools** to see other possible items and expand **Shared pool** for rewards common to several missions.
 
 The built-in list shows quantities, quality, blueprint settings and hexagons from the game files. Weights affect selection. Actual rewards depend on server settings. Some missions still need in-game verification, as indicated in the tool.
 
