@@ -174,7 +174,8 @@ From v0.4.3, choosing a map scans its installed level files. We verified the lay
 - Starting with v0.4.5, use **Explore** to toggle artifacts, loot crates and explorer notes. Click coordinates to center the map or hover over a diamond for latitude, longitude and height. Crates show possible spawn points. Coverage varies by the ASA map files installed locally.
 
 - **Built-in (No BE)** is the default. Launch ASA with **No BattlEye** in Steam and enable **Live tracking** in single-player or on a server that allows it. Drag to pause following and click the coordinates to resume. Use windowed or borderless mode for the minimap.
-- From v0.4.13, approved Overwolf developers can test **Overwolf · BE**. Live sessions with BE still need verification. After scanning, click **Open Overwolf app folder** and load `manifest.json` in Overwolf. Enable **Live tracking** and **Minimap** in the separate map app and move in ASA. Export and reload after rescanning. Each app saves its own pins and custom images.
+- **Overwolf · BE** is currently limited to approved Overwolf developers. Live sessions with BE still need verification. From v0.4.14, install Overwolf, sign in and click **Start Overwolf tracking** after scanning. Confirm installation of ASA Atlas if prompted. Subsequent clicks bring up the map, refresh layers and start tracking. Move in ASA to see your position. Toggle the minimap in ASA Atlas. Each app saves its own pins and custom images.
+- In v0.4.13, click **Open Overwolf app folder**, load `manifest.json` in Overwolf and enable tracking manually.
 
 ### Game commands
 
