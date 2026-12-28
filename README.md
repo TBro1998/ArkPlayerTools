@@ -257,7 +257,7 @@ Graphics tweaks, the auto clicker and the crosshair only affect your own compute
 
 Close ASA on Steam and remove other community translation patches. Keep the original game files. Go to **ASA → Game management → Translation**, choose a download route and click **Download and apply**. Launch in Simplified Chinese for bilingual item and creature names, Chinese fonts and the Troodon dossier. Some server messages may still appear in English.
 
-**Check and update** downloads changed or missing files. **Uninstall** removes the complete patch. Close the game before either operation.
+Player Tools v0.4.16 supports compressed downloads for patch v1.3.0 and later. **Check and update** downloads only changed or missing parts, then unpacks and verifies them. The progress bar shows the percentage, downloaded amount, total and current speed. **Uninstall** removes the complete patch. Close the game before either operation.
 
 ### Chinese localization for ASE
 
