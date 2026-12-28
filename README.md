@@ -175,9 +175,8 @@ From v0.4.3, choosing a map scans its installed level files. We verified the lay
 - Under **Dinos**, search by name or class and click a creature to see possible spawn areas in red. You can display these alongside resource nodes. Settings, mods and harvesting affect what you find in game.
 - Starting with v0.4.5, use **Explore** to toggle artifacts, loot crates and explorer notes. Click coordinates to center the map or hover over a diamond for latitude, longitude and height. Crates show possible spawn points. Coverage varies by the ASA map files installed locally.
 
-- **Built-in (No BE)** is the default. Launch ASA with **No BattlEye** in Steam and enable **Live tracking** in single-player or on a server that allows it. Drag to pause following and click the coordinates to resume. Use windowed or borderless mode for the minimap.
-- **Overwolf · BE** is currently limited to approved Overwolf developers. Live sessions with BE still need verification. From v0.4.14, install Overwolf, sign in and click **Start Overwolf tracking** after scanning. Confirm installation of ASA Atlas if prompted. Subsequent clicks bring up the map, refresh layers and start tracking. Move in ASA to see your position. Toggle the minimap in ASA Atlas. Each app saves its own pins and custom images.
-- In v0.4.13, click **Open Overwolf app folder**, load `manifest.json` in Overwolf and enable tracking manually.
+- Launch ASA with **No BattlEye** in Steam and enable **Live tracking** in single-player or on a server that allows it. Drag to pause following and click the coordinates to resume. Use windowed or borderless mode for the minimap.
+- With BattlEye (BE) enabled, live tracking is unavailable. You can still view resource nodes, creature spawn areas and map pins.
 
 ### Game commands
 
