@@ -79,6 +79,8 @@ The list has three tabs, “My servers”, “Wipe alerts” and “All servers�
 
 ### Player portal
 
+Compatible portals follow the ASE / ASA selector and remember the last page for each game. In a browser, open `/ase` or `/asa` at the host’s portal address. Join your ASA server, enter your EOS ID in your profile and confirm the private code sent in game. Once your save has synced, you can view your survivor and tribe in 3D while online.
+
 **Joining and game favourites.** Find your map under Servers on the portal home page. For a public ASE server in a browser, quit ARK, click **Enter game** and allow the browser to open Steam. In supported versions of Player Tools, click **Enter game / Add to favourites**, then choose either action at the bottom of the window. If ARK is already running, add the server and open **Join ARK → Favourites**. For a room, wait for a direct connection first. For a public ASA server, click **Copy command**, press Tab on the main menu, paste and press Enter.
 
 **Community chat.** Sign in with the same Steam account you use in game. Portals with automatic map detection show your survivor name in chat and your Steam name as secondary profile information. With Player Portal 0.6.22 and Commander 0.4.13, you can use the shop and read and send messages on your last known map while offline or transferring. The roster refreshes every 30 seconds. The portal switches when it detects your new map. Join the game for events, draws and in-game delivery. You can read chat while the save syncs. If you see a chat cooldown, send your message again once your survivor name appears. General spans maps. Tribe channels are specific to each server and tribe. In the portal and in-game overlay, type up to 100 characters on one line and press Enter to send. On versions with Members, you can send direct messages and block or unblock players. Use the portal to reply, mention, search, recall, share photos and emoji, or link items from an available shop. Click the bell for Do not disturb.
@@ -119,7 +121,7 @@ The tools under "Game tools" work without joining a room.
 
 **Record a shortcut.** Click the keyboard button, press up to three keys together including modifiers, then release them to save. Try **K**, **J+K** or **Ctrl+Shift+K**. Click again or switch windows to cancel. Use separate shortcuts for the main window, chat input, scrolling, auto clicker, favourite command and Import CCC. Older builds offer an F1–F12 list or a direct F3 toggle.
 
-If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembers this choice for Graphics, Commands, Items & creatures, the console key in Input settings and the server list. Mixed rooms and player sites show servers for your game first. Click the connection at the bottom to return to your room or server.
+If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembers this choice for Graphics, Commands, Items & creatures, the console key in Input settings and the server list. Mixed rooms show servers for your game first. Compatible player portals open the selected game. Click the connection at the bottom to return to your room or server.
 
 - **Display & controls** contains Auto-clicker, Crosshair and Graphics. ASE also has Game filters. Expand “Game folder & setup” for ReShade settings.
 - **Game reference** is the second group from v0.4.6 onward. From v0.4.7, it lists Game maps, Item guide, Creature guide and Mission rewards for both games.
