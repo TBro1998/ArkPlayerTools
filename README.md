@@ -63,6 +63,8 @@ If ports such as 7777, 7778 or 27015 are already taken on your computer, Player 
 
 ### Server list
 
+Starting with v0.4.11, if the IPv6 connection drops while loading “All servers” in ASE or ASA, Player Tools automatically retries once over IPv4. Your search, filters and page stay in place. If the connection still fails, click “Retry”.
+
 "Servers" at the top lists servers with a public IP that you join without a P2P room. Switch between ASE and ASA. Filters and sorting match the website: filter by map, region, mode, XP rate, password, free slots, plugins, mods and more, sort by players, comments, rates or newest, and search names, maps and mods.
 
 The list has three tabs, “My servers”, “Wipe alerts” and “All servers”. On builds with an ASE / ASA switch in the top bar, each tab shows the selected game and each game remembers its own filters. “My servers” opens first and lists servers you joined through Player Tools (by launching the game, adding a Steam favourite or copying an address or command) plus the ones you starred with ☆. It keeps up to 50 servers across both games. Starred ones stay and the rest are ordered by most recently joined. Each row shows the current player count, opens the owner's player portal if available, and lets you unstar the server or remove it. Switch to “All servers” to search, filter and sort.
