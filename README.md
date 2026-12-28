@@ -29,7 +29,7 @@
 - **ASE version switching**: download the differences once, then switch between Snail Aquatica (361) and Wildcard Original (358) in one click
 - **Graphics**: pick individual tweaks and mix them yourself, each with its side effects explained, and always reversible
 - **Clicker · Crosshair**: a hotkey-toggled auto clicker that clicks repeatedly or holds a key and pauses when you leave the game, plus a crosshair at the center of the game window in the style and color you pick
-- **Chinese localization**: one click puts the community Simplified Chinese translation into the ASE game files, filling in what the official translation is missing, and it can be restored any time
+- **Chinese localization**: apply or restore the community translation for ASE, or install bilingual item and creature names and Chinese fonts for ASA on Steam
 - **Painting import**: bring paintings made on [arkfgf.com/paint](https://arkfgf.com/en/paint) into the game
 
 ## Download and install
@@ -125,7 +125,7 @@ If the top bar shows **ASE / ASA**, choose your game there. Player Tools remembe
 
 - **Display & controls** contains Auto-clicker, Crosshair and Graphics. ASE also has Game filters. Expand “Game folder & setup” for ReShade settings.
 - **Game reference** is the second group from v0.4.6 onward. From v0.4.7, it lists Game maps, Item guide, Creature guide and Mission rewards for both games.
-- **Game management** includes Game version, Mod manager and Translation for ASE. Search mods by name or ID. Bulk unsubscribe applies to checked items in the current results. Starting with v0.3.0, select ASA to try the experimental In-place update feature.
+- **Game management** includes Game version, Mod manager and Translation for ASE. Search mods by name or ID. Bulk unsubscribe applies to checked items in the current results. Select ASA for experimental In-place update and, from v0.4.15, the bilingual patch.
 - **Single player / admin** contains Commands and Input settings. In v0.4.6 and earlier, Items & creatures is also here. Open Input settings to manage admin logins, favourites, hotkeys and how commands are sent.
 
 ### Item guide and Creature guide
@@ -253,7 +253,13 @@ On builds with category tabs, open **Selected** to review your choices. For ASE,
 
 Graphics tweaks, the auto clicker and the crosshair only affect your own computer. Servers have their own rules, so check that the server allows them.
 
-### Chinese localization (ASE only)
+### Chinese localization for ASA
+
+Close ASA on Steam and remove other community translation patches. Keep the original game files. Go to **ASA → Game management → Translation**, choose a download route and click **Download and apply**. Launch in Simplified Chinese for bilingual item and creature names, Chinese fonts and the Troodon dossier. Some server messages may still appear in English.
+
+**Check and update** downloads changed or missing files. **Uninstall** removes the complete patch. Close the game before either operation.
+
+### Chinese localization for ASE
 
 Puts the built-in community Simplified Chinese translation into ASE's game files, filling in entries the official translation is missing. Set the in-game language to Simplified Chinese.
 
