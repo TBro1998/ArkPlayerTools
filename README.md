@@ -215,6 +215,8 @@ The standby copy uses fast S2 compression. Each part holds about 4 GiB of source
 
 **Fast switching** keeps both installations unpacked and requires hard links for the initial snapshot. After an interruption, connect the cache drive and select **Restore installation** to resume with the original settings.
 
+From v0.4.17, both modes preserve a junction or symbolic link at Steam’s `steamapps/common/ARK` folder. If the game is on another drive, keep it connected and allow space there for the standby copy. Choose a compression folder outside the game directory.
+
 Once both versions are ready, you can switch locally in one click. They share saves and Workshop mods. Steam may still download new game patches.
 
 ### ASE game filters
