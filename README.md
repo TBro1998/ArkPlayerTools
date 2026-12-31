@@ -91,6 +91,8 @@ Switch channels with an empty draft. Press Enter alone to send and Esc to return
 
 **Chat commands.** When the host shares commands, open Chat commands in the portal to read the list and descriptions. Join the server and close game chat. Click Select, check the game and command at the bottom of Player Tools, then click Fill game chat. Add any arguments in ARK and press Enter to send. In a browser or older app, copy the command and paste it into game chat.
 
+**Cross-map Element transfers.** With the shared wallet enabled and TBroMarket 1.1 installed, join an ASE map, dismount and close game chat. In Player Portal → Player market, select 100, 500 or 1000 or enter an amount. Check `/deposit amount` at the bottom of Player Tools and click Deposit in game. The app opens chat and sends the command. Once the wallet shows the deposit, join another participating map in the same portal and click Withdraw in game.
+
 Player Tools displays the portal website hosted by the server owner. Use the refresh button beside the portal name to load updates. The owner chooses which shops, activities and markets to enable.
 
 When the owner runs a player portal, "Portal" at the top shows the announcements, server status, rules and guides, a summary of each server's settings and the shop. For a P2P room the portal appears once you have joined and see "Connected directly". For a public server you joined from the Server List in Player Tools ("Join game", "Add to favorites", or copying its address or command), Player Tools recognizes the server while the game is running and opens its portal, with the shop set to the server you are on. You can also click "Open with Player Tools" on its arkfgf.com page or paste the address the owner gave you.
