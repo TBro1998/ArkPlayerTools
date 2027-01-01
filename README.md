@@ -286,9 +286,9 @@ Import pins, filtered notes, artifacts, loot or TXT with one name,latitude,longi
 
 ### Graphics comparison and ASA mods
 
-In ASE, choose Everyday, Combat or Low spec, then adjust individual options. Take the first shot and keep Graphics open while applying the settings and restarting ASE. Return to the same view for the second shot. Switch to ASE within five seconds of each capture and drag the slider to compare.
+Pick individual graphics options in either game. In ASE, take the first shot and keep Graphics open while applying the settings and restarting ASE. Return to the same view for the second shot. Switch to ASE within five seconds of each capture and drag the slider to compare.
 
-Select Everyday, Combat or Low spec. Switch back to ASA within five seconds of starting each capture. Use the same view before and after applying console commands, then compare with the slider. Apply to Engine.ini saves supported settings. Remove block clears the overrides. Keep Player Tools open until ASA exits to apply queued graphics and waypoint edits. Files are backed up before writing.
+Switch back to ASA within five seconds of starting each capture. Use the same view before and after applying console commands, then compare with the slider. Apply to Engine.ini saves supported settings. Remove block clears the overrides. Keep Player Tools open until ASA exits to apply queued graphics and waypoint edits. Files are backed up before writing.
 
 Under Game management → Mod manager, check disk usage and filter by name or ID. Back up saves and exit ASA before recycling selected folders. Empty the Recycle Bin to reclaim space. Mod structures and creatures may disappear. Subscribed mods may download again.
 
