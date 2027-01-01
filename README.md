@@ -30,7 +30,7 @@
 - **Graphics**: pick individual tweaks and mix them yourself, each with its side effects explained, and always reversible
 - **Clicker · Crosshair**: a hotkey-toggled auto clicker that clicks repeatedly or holds a key and pauses when you leave the game, plus a crosshair at the center of the game window in the style and color you pick
 - **Chinese localization**: apply or restore the community translation for ASE, or install bilingual item and creature names and Chinese fonts for ASA on Steam
-- **Painting import**: bring paintings made on [arkfgf.com/paint](https://arkfgf.com/en/paint) into the game
+- **Painting Studio** — create, tile, export and import designs locally
 
 ## Download and install
 
@@ -38,7 +38,7 @@ Download from [arkfgf.com/download](https://arkfgf.com/en/download) (mirrors are
 
 | File | Description |
 | --- | --- |
-| `ArkPlayerTools-<version>-windows-x64-setup.exe` (recommended) | Installer: the "Join / Open / Import with Player Tools" buttons on the website open the app directly, and it tells you when an update is available |
+| `ArkPlayerTools-<version>-windows-x64-setup.exe` (recommended) | Installer: the "Join / Open with Player Tools" buttons on the website open the app directly, and it tells you when an update is available |
 | `ArkPlayerTools-<version>-windows-x64-portable.zip` | Portable: unzip and run, nothing written to the registry; the website can't open it and it doesn't update itself |
 | `SHA256SUMS.txt` | Checksums for verifying the downloads |
 
@@ -245,7 +245,7 @@ In ReShade global settings, search existing ReShade.ini keys and edit values in 
 On builds with category tabs, open **Selected** to review your choices. For ASE, use **Apply** or **Update settings** at the bottom. Open **Backup & restore** to undo changes. For ASA, copy the command at the bottom.
 
 - **ASE**: written to `Engine\Config\BaseDeviceProfiles.ini` in the game folder and applied the next time the game starts. The original file is backed up first (`BaseDeviceProfiles.ini.arkfgf-backup` in the same folder). "Remove Player Tools changes" removes only the section Player Tools wrote; "Restore original file" puts the backup back
-- **ASA**: generates console commands; press Tab in the game to open the console and paste them. Restarting the game restores the defaults. The "Restore global illumination" option turns global illumination back on, so Aberration caves get their color back without restarting the game
+- **ASA**: generates console commands; press Tab in the game to open the console and paste them. Console changes expire on restart. Use Remove block to clear saved Engine.ini overrides. The "Restore global illumination" option turns global illumination back on, so Aberration caves get their color back without restarting the game
 - **ASE old third-person camera**: a setting the game menu doesn't offer. The camera goes back to the old behavior and no longer zooms in and out when you turn or stand against a wall. It is written to `GameUserSettings.ini` and can only be changed while the game is closed (the game overwrites that file when it exits)
 - In ASE, choose your own graphics settings. Adjust the frame rate limit under Performance and search by field name under Parameters. Review your choices under Selected. Click “Apply” the first time or “Update settings” after changes, then restart the game
 - “Remove Underwater Blindness” disables scope mods and the vision effects of the Tek Helmet and Snow Owl. “Remove Water Surface” also hides placement previews, projectile trails and supply drop beams. If “Fullbright Surface Light” turns the screen half black and half white on some maps, try adding `-sm4` to Steam launch options
@@ -274,9 +274,27 @@ Puts the built-in community Simplified Chinese translation into ASE's game files
 - Restart the game for the change to take effect if it is running. After applying or restoring, the Chinese names in Items and creatures are rescanned automatically
 - Localization only changes the game files on your own computer
 
-### Painting import
+### Painting Studio
 
-On [arkfgf.com/paint](https://arkfgf.com/en/paint), turn an image into an in-game painting (canvases, flags, signs and more, for both ASE and ASA) and click "Import with Player Tools". Confirm the preview and Player Tools puts it in the game's painting folder (`ShooterGame\Saved\MyPaintings` in the game folder) without overwriting paintings that have the same name. In the game, hold a paintbrush, left-click the target and choose "Load" at the top left of the painting screen. Carry the dyes it needs.
+Choose ASE or ASA and open **Game Tools → Display & controls → Painting Studio**. Choose, paste or drop an image up to 20 MB. Set the target, fit, dithering and dyes. Tile canvases up to 4×4. Preview and import directly, or export one .pnt or a ZIP of tiles (r for row, c for column). Both editions work locally and keep existing paintings. Bring dyes and left-click the matching target with your brush. Load the design at the top left. Use Open paintings folder to check ShooterGame\Saved\MyPaintings.
+
+### ASA notes, waypoints and HUD OCR
+
+Choose an installed map and open Notes & waypoints. Progress uses note IDs and the local profile. Unknown entries are listed separately. Track nearest uses manual or live coordinates and updates after the profile changes. Direction and straight-line distance appear on the minimap too. HUD OCR uses Windows OCR on the top-left Tek coordinates displayed with H in the foreground. Check the selected map and readings or enter coordinates manually.
+
+Import pins, filtered notes, artifacts, loot or TXT with one name,latitude,longitude,height or SavedMinimapMarks entry per line. Skip, replace or append distinct positions. Show, hide or delete selected waypoints. Restoring the backup affects all maps.
+
+### Graphics comparison and ASA mods
+
+In ASE, choose Everyday, Combat or Low spec, then adjust individual options. Take the first shot and keep Graphics open while applying the settings and restarting ASE. Return to the same view for the second shot. Switch to ASE within five seconds of each capture and drag the slider to compare.
+
+Select Everyday, Combat or Low spec. Switch back to ASA within five seconds of starting each capture. Use the same view before and after applying console commands, then compare with the slider. Apply to Engine.ini saves supported settings. Remove block clears the overrides. Keep Player Tools open until ASA exits to apply queued graphics and waypoint edits. Files are backed up before writing.
+
+Under Game management → Mod manager, check disk usage and filter by name or ID. Back up saves and exit ASA before recycling selected folders. Empty the Recycle Bin to reclaim space. Mod structures and creatures may disappear. Subscribed mods may download again.
+
+### Exact spawn and command queue
+
+Expand Exact spawn in the creature admin panel to customize stats, imprint, saddle and colors. Queue commands from commands, items or creatures, reorder them separately for each game, copy a combination or set the interval and run. Use single-player or server admin privileges. Keep ARK focused during execution.
 
 ## FAQ
 
