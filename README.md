@@ -51,7 +51,7 @@ Download from [arkfgf.com/download](https://arkfgf.com/en/download) (mirrors are
 ### P2P rooms
 
 1. Pick a room in the [P2P lobby](https://arkfgf.com/en/rooms), or click "Join with Player Tools" on a room page
-2. Sign in with Steam: with the Steam client running, a Steam window opens and you just click "Sign in"; otherwise sign in in your browser. Player Tools never sees your password
+2. Click "Sign in with Steam". Starting with v0.5.3, Player Tools opens the Steam window directly if you're signed in to the client. Check your account and click "Sign in". If you're signed out or the client can't be opened, finish signing in through your default browser. If an older version prompts you to get a new app to open the Steam link, update Player Tools or exit Steam from the system tray and try again. Player Tools never sees your password
 3. Click "Join" and wait for "Connected directly", then click "Play". Player Tools adds the server to your Steam favorites and starts ARK
 4. In the game's main menu, open "Join ARK", switch to "Favorites" and join the server
 
